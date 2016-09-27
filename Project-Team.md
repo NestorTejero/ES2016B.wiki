@@ -16,6 +16,7 @@ Gifre Rosales Joaquim	quimix93
 Morales Osorio Irene	ire925
 Perarnau Meyer Josep	jmeyerr
 Samso Muñoz Karen	kkaren
+Soler Christian Jose	solero93
 ````
 # To be defined
 ````
