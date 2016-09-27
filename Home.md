@@ -1,0 +1,9 @@
+# Welcome to the ES2016B wiki!
+
+[Project Team](Project Team)
+
+[Product backlog](Product backlog)
+
+### Resources
+- Trello: [board basics](https://trello.com/guide/board_basics.html).
+- Travis for Unity continuous integration: https://github.com/gpascualg/Travis4Unity
