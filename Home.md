@@ -6,4 +6,4 @@
 
 ### Resources
 - Trello: [board basics](https://trello.com/guide/board_basics.html).
-- Travis for Unity continuous integration: https://github.com/gpascualg/Travis4Unity
+- Travis for Unity continuous integration: https://github.com/gpascualg/Travis4Unity based on [Customizing the Build](https://docs.travis-ci.com/user/customizing-the-build/).
