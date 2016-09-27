@@ -1,9 +1,28 @@
-**TEAM A. Models**
+# Designers
+````
+Domenech Miro Judit	jdomenmi7
+Fernandez Coderch Victor	vfernaco
+Juan San Martín Jesus	jesusleon1995
+Lönn Stefan Rolf	stefanlonn
+Ortega Garcia Pau	pauortega
+Ubeda Martinez Iñaki	iubeda
+````
+# Programmers
+````
+Campos Martin Victor	vcampoma7
+Danylenko Oleksandr	sashadgt
+Fernandez Palomo iñaki	ifernapa10
+Gifre Rosales Joaquim	quimix93
+Morales Osorio Irene	ire925
+Perarnau Meyer Josep	jmeyerr
+Samso Muñoz Karen	kkaren
+````
 
-| Name          | user           | rol  |
-| ------------- |:-------------:| :-----:|
-| Cola Saborit Alex| coltronruso| Designer|
-| Conesa Parras Natalia    | NataliaConesa|   Designer |
-| Palaso Cera Artur | apalasce7     |    Designer |
-| Zardain Rodriguez Leandro Ivan | leandroizr |Designer|
+**TEAM A. Models A**
+
+**TEAM B. Models B**
+
+**TEAM C Game Logic, Game Design and Map Design**
+
+**TEAM D  User Xperience**
 
