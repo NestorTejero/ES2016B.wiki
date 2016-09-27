@@ -17,6 +17,13 @@ Morales Osorio Irene	ire925
 Perarnau Meyer Josep	jmeyerr
 Samso Muñoz Karen	kkaren
 ````
+# To be defined
+````
+Torres Salido Jordi	majosa
+Benito Martinez Joan	??
+Cardona Mari Sonia	??
+Pascual Miralles Nicolas	??
+
 
 **TEAM A. Models A**
 
