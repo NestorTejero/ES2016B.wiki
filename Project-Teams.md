@@ -31,5 +31,4 @@
 ````
 Torres Salido Jordi	majosa
 Cardona Mari Sonia	??
-Pascual Miralles Nicolas	??
 ````
