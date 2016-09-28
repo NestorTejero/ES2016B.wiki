@@ -1,4 +1,7 @@
-# Welcome to the ES2016B wiki!
+# Tower defense game
+
+Let's make the Edifici Històric de la UB be the tower to defense!
+
 
 [Project Teams](Project Teams)
 
