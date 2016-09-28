@@ -14,6 +14,7 @@
 | Danylenko Oleksandr|sashadgt|programmer|
 | Samso Muñoz Karen|kkaren|programmer|
 | Perarnau Meyer Josep|jmeyerr|programmer|
+|Pascual Miralles Nicolas|??|programmer|
 
 
 ### TEAM C. User Xperience
@@ -24,12 +25,11 @@
 | Morales Osorio Irene|ire925|programmer|
 | Gifre Rosales Joaquim|quimix93|programmer|
 | Ortega Garcia Pau|pauortega|designer|
-
+| Benito Martinez Joan|??|programmer|
 
 # To be defined
 ````
 Torres Salido Jordi	majosa
-Benito Martinez Joan	??
 Cardona Mari Sonia	??
 Pascual Miralles Nicolas	??
 ````
