@@ -5,6 +5,7 @@
 | Fernandez Coderch Victor|vfernaco|designer|
 | Juan San Martín Jesus|jesusleon1995|designer|
 | Lönn Stefan Rolf|stefanlonn|designer|
+|Torres Salido Jordi|majosa|designer|
 
 ### TEAM B. Game Logic, Game Design and Map Design
 | Name          | user           | rol  |
@@ -29,6 +30,5 @@
 
 # To be defined
 ````
-Torres Salido Jordi	majosa
 Cardona Mari Sonia	??
 ````
