@@ -6,6 +6,7 @@
 | Juan San Martín Jesus|jesusleon1995|designer|
 | Lönn Stefan Rolf|stefanlonn|designer|
 | Ortega Garcia Pau|pauortega|designer|
+|Cardona Mari Sonia|??|??
 
 ### TEAM B. Game Logic, Game Design and Map Design
 | Name          | user           | rol  |
@@ -27,9 +28,3 @@
 | Gifre Rosales Joaquim|quimix93|programmer|
 |Torres Salido Jordi|majosa|designer|
 | Perarnau Meyer Josep|jmeyerr|programmer|
-
-
-# To be defined
-````
-|Cardona Mari Sonia|??|??
-````
