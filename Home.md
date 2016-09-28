@@ -1,6 +1,6 @@
 # Welcome to the ES2016B wiki!
 
-[Project Team](Project Team)
+[Project Teams](Project Teams)
 
 [Product backlog](Product backlog)
 
