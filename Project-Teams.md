@@ -1,3 +1,11 @@
+### TEAM A. Models: building and characters
+
+### TEAM B. Game Logic, Game Design and Map Design
+
+### TEAM C. User Xperience
+
+---
+
 # Designers
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
