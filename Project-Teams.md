@@ -14,7 +14,7 @@
 | Soler Christian Jose|solero93|programmer|
 | Danylenko Oleksandr|sashadgt|programmer|
 | Samso Muñoz Karen|kkaren|programmer|
-|Pascual Miralles Nicolas|??|programmer|
+|Pascual Miralles Nicolas|niko227|programmer|
 | Benito Martinez Joan|??|programmer|
 
 
