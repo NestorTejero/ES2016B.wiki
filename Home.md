@@ -1,11 +1,9 @@
 # Tower defense game
 
-Let's make the Edifici Històric de la UB be the tower to defense!
+Let's make the Monument a Colom be the tower to defense!
 
-
-[Project Teams](Project Teams)
-
-[Product backlog](Product backlog)
+- [Project Teams](Project Teams)
+- [Product backlog](Product backlog)
 
 ### [Best practices](https://github.com/eloipuertas/ES2016F/wiki#best-practices)
 
