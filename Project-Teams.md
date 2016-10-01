@@ -1,4 +1,6 @@
-### TEAM A. Models: building and characters
+### TEAM A
+Models: building and characters
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
 | Domenech Miro Judit|jdomenmi7|designer|
@@ -8,7 +10,9 @@
 | Ortega Garcia Pau|pauortega|designer|
 |Cardona Mari Sonia|??|designer|
 
-### TEAM B. Game Logic, Game Design and Map Design
+### TEAM B
+Game Logic, Game Design and Map Design
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
 | Ubeda Martinez Iñaki|iubeda|designer|
@@ -19,7 +23,9 @@
 | Benito Martinez Joan|JoanBenito|programmer|
 
 
-### TEAM C. User Xperience
+### TEAM C
+User Xperience
+
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
 | Campos Martin Victor|vcampoma7|programmer|
