@@ -6,6 +6,7 @@ Let's make the Monument a Colom be the tower to defense!
 - [Product backlog](Product backlog)
 
 ### [Best practices](https://github.com/eloipuertas/ES2016F/wiki#best-practices)
+- [Design decisions](design decisions)
 
 ### Resources
 - Trello: [board basics](https://trello.com/guide/board_basics.html).
