@@ -4,9 +4,9 @@
 
 Let's make the Monument a Colom be the tower to defense!
 
-- [Project Teams](Project Teams)
-- [Product backlog](Product backlog)
-- [Design notes](Design notes)
+* [Project Teams](Project Teams)
+* [Product backlog](Product backlog)
+* [Design notes](Design notes)
 
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
