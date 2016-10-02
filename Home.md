@@ -5,6 +5,9 @@ Let's make the Monument a Colom be the tower to defense!
 - [Project Teams](Project Teams)
 - [Product backlog](Product backlog)
 
+### Guides
+* [Git - guia ràpida (consola/Bash)](git - guia ràpida)
+
 ### Best practices
 * [Git best practices](git best practices)
 * [C# best practices](C%23-best-practices)
