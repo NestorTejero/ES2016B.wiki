@@ -7,7 +7,7 @@ To be defined
 To be defined
 
 ## Theme:
-Game based Tower Defense. In our case, the tower defense is the building Edifici Històric of the Universitat de Barcelona, in Plaça Universitat, Barcelona.
+Game based Tower Defense. In our case, the [tower defense](https://en.wikipedia.org/wiki/Tower_defense) is the building Edifici Històric of the Universitat de Barcelona, in Plaça Universitat, Barcelona.
 
 #### Attackers
 By Order of priority:
