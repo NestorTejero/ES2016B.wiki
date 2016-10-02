@@ -1,5 +1,5 @@
-## TEAM A
-Models: building and characters
+# TEAM A
+## Models: building and characters
 
 ###Tasques:
 * Crear, Modelar, Animar tots els personatges, els edificis i d'altres objectes.
@@ -19,8 +19,8 @@ Models: building and characters
 | Ortega Garcia Pau|pauortega|designer|
 |Cardona Mari Sonia|??|designer|
 
-## TEAM B
-Game Logic, Game Design and Map Design
+# TEAM B
+## Game Logic, Game Design and Map Design
 
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
@@ -32,8 +32,8 @@ Game Logic, Game Design and Map Design
 | Benito Martinez Joan|JoanBenito|programmer|
 
 
-## TEAM C
-User Xperience
+# TEAM C
+## User Xperience
 
 | Name          | user           | rol  |
 | ------------- |:-------------:| :-----:|
