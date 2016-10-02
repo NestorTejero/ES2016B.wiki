@@ -15,6 +15,6 @@ Let's make the Monument a Colom be the tower to defense!
 * Game Structure
 
 ### Resources
-- Trello: [board basics](https://trello.com/guide/board_basics.html).
+- <s> Trello: [board basics](https://trello.com/guide/board_basics.html).</s>
 - Travis for Unity continuous integration: https://github.com/gpascualg/Travis4Unity based on [Customizing the Build](https://docs.travis-ci.com/user/customizing-the-build/).
 - Slack: https://github.com/integrations/slack
