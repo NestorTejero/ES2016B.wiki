@@ -1,3 +1,5 @@
+## [Track of sessions: goals and to-dos](Sessions)
+
 # Tower defense game
 
 Let's make the Monument a Colom be the tower to defense!
