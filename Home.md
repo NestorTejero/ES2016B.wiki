@@ -9,6 +9,7 @@ Let's make the Monument a Colom be the tower to defense!
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
 
 ### Best practices
+- [Git commit messages](https://wiki.openstack.org/wiki/GitCommitMessages)
 * [Git best practices](git best practices)
 * [C# best practices](C%23-best-practices)
 * [Design decisions](design decisions)
