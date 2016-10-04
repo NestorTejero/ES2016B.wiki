@@ -6,6 +6,7 @@ Let's make the Monument a Colom be the tower to defense!
 
 * [Project Teams](Project Teams)
 * [Product backlog](Product backlog)
+ * [Backlog Sprint 1](Backlog Sprint 1)
 * [Design notes](Design notes)
 
 ### Guides
