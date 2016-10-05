@@ -12,6 +12,5 @@ B. GAME LOGIC, GAME DESIGN AND MAP DESIGN
 
 C. USER XPERIENCE
 * \#4 As a player I want a [HUD](https://en.wikipedia.org/wiki/HUD_(video_gaming)) display to see my team status.
-
 * \#1 As a player I want to place units in order to beat the enemy units.
 * \#10 As a Game Designer I want to have several paths to go through the player tower.
