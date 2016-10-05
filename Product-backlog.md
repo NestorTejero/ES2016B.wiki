@@ -1,4 +1,4 @@
-* \#1 As a player I want to place units in order to beat the enemy units.
+* \#1 As a player I want to place units in order to beat the enemy units. TEAMS A, B, C
 * \#-All teams
 * \#2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.
 * \#3 As a player I want a tower to defense.
