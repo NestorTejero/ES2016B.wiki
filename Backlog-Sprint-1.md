@@ -10,3 +10,12 @@
 - Música i efectes sonors: Posar música de fons als títols principals i fer l'efecte de so al llançar algun projectil.
 - Llum i ambientació: Col·locar una llum que faci un ambient UB (a definir què vol dir això).
 - Càmera: Es vol veure una càmera isomètrica que enfoqui la torre contínuament.
+
+# TEAM A
+Scrum master: Domenech Miro Judit
+
+# TEAM B
+Scrum master: Ubeda Martinez Iñaki
+
+# TEAM C
+Scrum master: Campos Martin Victor
