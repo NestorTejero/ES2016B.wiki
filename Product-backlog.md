@@ -8,7 +8,7 @@ B. GAME LOGIC, GAME DESIGN AND MAP DESIGN
 * \#6 As a Game Designer I want several maps of different difficulty
 * \#8 As a player I want to play against another player in local play
 * \#9 As a player I want to play against another player in a lan.
-* \#20. As a designer, I want the game is developed in a 3D Isometric.
+* \#20. As a designer, I want the game to be developed in a 3D Isometric.
 
 C. USER XPERIENCE
 * \#4 As a player I want a [HUD](https://en.wikipedia.org/wiki/HUD_(video_gaming)) display to see my team status.
