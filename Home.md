@@ -24,3 +24,4 @@ Let's make the Monument a Colom be the tower to defense!
 * <s> Trello: [board basics](https://trello.com/guide/board_basics.html).</s>
 * Travis for Unity continuous integration: https://github.com/gpascualg/Travis4Unity based on [Customizing the Build](https://docs.travis-ci.com/user/customizing-the-build/).
 * Slack: https://github.com/integrations/slack
+* [GitHub as a workflow](http://hugogiraudel.com/2015/08/13/github-as-a-workflow/)
