@@ -1,5 +1,5 @@
 * \#1 As a player I want to place units in order to beat the enemy units.
-All teams
+* \#-All teams
 * \#2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.
 * \#3 As a player I want a tower to defense.
 * \#4 As a player I want a [HUD](https://en.wikipedia.org/wiki/HUD_(video_gaming)) display to see my team status.
