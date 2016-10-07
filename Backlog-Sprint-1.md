@@ -16,7 +16,7 @@ Scrum master: Domenech Miro Judit
 
 # TEAM B
 Scrum master: Ubeda Martinez Iñaki
-[Sprint1 Team B](https://github.com/NestorTejero/ES2016B/wiki/Sprint-BackLog1-Team-B)
+[Sprint1 Team B](https://github.com/NestorTejero/ES2016B/wiki/Sprint1-BackLog---Team-B)
 
 # TEAM C
 Scrum master: Campos Martin Victor
