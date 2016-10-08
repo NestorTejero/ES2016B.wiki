@@ -17,7 +17,7 @@
 | Juan San Martín Jesus|jesusleon1995|designer|
 | Lönn Stefan Rolf|stefanlonn|designer|
 | Ortega Garcia Pau|pauortega|designer|
-|Cardona Mari Sonia|??|designer|
+| <s>Cardona Mari Sonia</s>|||
 
 # TEAM B
 ## Game Logic, Game Design and Map Design
