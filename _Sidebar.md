@@ -3,5 +3,6 @@
  - [TEAM A: Models: building and characters](Project%20Teams#team-a)
  - [TEAM B: Game Logic, Game Design and Map Design](Project%20Teams#team-b)
  - [TEAM C: User Xperience](Project%20Teams#team-c)
+- [Design notes](Design notes)
 - [Product backlog](Product backlog)
  * [Backlog Sprint 1](Backlog Sprint 1)
