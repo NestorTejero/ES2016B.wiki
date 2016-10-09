@@ -11,6 +11,23 @@
 - Llum i ambientació: Col·locar una llum que faci un ambient UB (a definir què vol dir això).
 - Càmera: Es vol veure una càmera isomètrica que enfoqui la torre contínuament.
 
+# Com ho volem fer?
+
+A classe vam recórrer el [Product backlog](Product backlog). Posteriorment, a les [Design notes](Design notes) hem perfilat l'abast del joc d'una forma més precisa.
+
+A l'hora d'afrontar aquest sprint hauríeu de fer el següent:
+
+- A cada equip, agafeu el backlog amb les èpiques que vam identificar com pròpies del vostre equip.
+- Creeu tasques/issues que les referenciïn d'acord al comentat a classe.
+
+Per exemple, donat _#1 As a player I want to place units in order to beat the enemy units. TEAMS A, B, C_, 
+- el team A (models i buildings) pot crear una història del tipus _#1.1 As a player I want to have units._, per la qual crearíeu diferents tasques del tipus _1/ Crear torreta que llenci pedres_ i _2/ Visualitzar ombra de la torreta al terra_ o similar.
+- En paral·lel, l'equip B (lògica) podria crear _1/ Implementar acció de llençar pedres_, _2/ Implementar acció d'indicar quant crèdit de pedres li queda a la torreta_.
+
+Valoreu quantes hores pot significar una tasca determinada i poseu tantes tasques fins que sumin 8 h totals per persona i sprint.
+
+Pot ajudar-vos editar la pàgina de _Product backlog_ creant una subsecció per cada equip on anar desglossant les èpiques en històries.
+
 # TEAM A
 Scrum master: Domenech Miro Judit
 
