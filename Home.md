@@ -2,7 +2,7 @@
 
 # Tower defense game
 
-Let's make the Monument a Colom be the tower to defense!
+Let's make the Edifici Històric de la UB be the tower to defense!
 
 * [Project Teams](Project Teams)
 * [Product backlog](Product backlog)
