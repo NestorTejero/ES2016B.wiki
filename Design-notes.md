@@ -1,9 +1,6 @@
 #Design notes about the Video Game
 
-## Video Game Title:
-To be defined
-
-## Video Game Development Name:
+## Video Game Name
 To be defined
 
 ## Theme:
@@ -28,3 +25,27 @@ By order of priority:
 #### Building
 1. Edifici Històric, Universitat de Barcelona
 2. Enemy building (Universitat Politècnica de Catalunya, for example)
+
+### Map
+Barcelona nowadays.
+
+### How to play
+- There are two teams.
+- The player can decide what team he wants to play with.
+- The aim of the player is to protect himself from the attack of the enemy. This means keeping alive as long as possible.
+- The aim of the enemy is to attack and destroy the player.
+  - The enemy is programmed with some IA.
+  - The enemy has to follow the paths in the map.
+  - The paths may vary: since it is a city map, cars have to follow streets, whereas pedestrians follow sidewalks... and police may use any random path.
+- Once an enemy gets into the building, it hits it. The side of the building, then, gets damaged. Every time this happens, the building loses "credit". When the credit is over, the player has lost.
+- The player protects himself by placing little towers throughout the building from which he can shoot the enemies.
+  - These towers can be created when the player has enough credit.
+  - These towers can shoot those enemies that are nearby when the player clicks on them.
+  - These towers can be destroyed by the enemies.
+  - These towers are placed with the mouse.
+- The player also protects himself by shooting from the main tower.
+- The player gets coins from shooting and killing the enemy.
+- These coins can be used to repair any little tower or the main one, and also to place new ones.
+- Coins are also earned by surviving a "screen" by an amount of time (one minute or so).
+- Every time a screen finishes, if the player is still alive he has some time to use the coins to do reparations and to place little towers.
+- While playing in a given screen, the player can also use the coins to do reparations and to place little towers, but the enemies are attacking in the meanwhile.
