@@ -12,7 +12,13 @@ Each time you have to start a task do:
 
 After having finished your task:
 
-4. git merge dev\_programming (if not on branch name\_of\_task, do git checkout name\_of\_task)
+1. git checkout dev\_programming
+
+1. git pull
+
+1. git checkout name\_of\_task
+
+4. git merge dev\_programming (joins changes of dev\_programming with name_\of\_task)
 
 5. Solve conflicts using a mergetool or as you wish
 
