@@ -1,4 +1,4 @@
-#For programmers:
+##For programmers:
 
 Each time you have to start a task do: [pasito a pasito]
 
@@ -6,7 +6,9 @@ Each time you have to start a task do: [pasito a pasito]
 
 2. git checkout -b name\_of\_task (creates new branch called name\_of\_task and changes to it)
 
-3. Do task, all commits and push go on that branch
+3. Do task. All commits and push go on that branch
+
+***
 
 After having finished your task:
 4. git merge dev\_programming (if not on branch name\_of\_task, do git checkout name\_of\_task)
@@ -21,7 +23,7 @@ After having finished your task:
 
 9. Click "Create pull request" (Write some comments if you want to)
 
-10. [OPTIONAL] Wait for someone to accept your pull request (sharing guilt with the one who accepted)
+10. [OPTIONAL] Wait for someone to accept your pull request (sharing guilt with the one who accepted 😸)
 
 11. [IMPORTANT] After Travis finished its checks, there'll be a button that says "Merge pull request", **click the arrow on its side** and select "Squash and Merge".
 
@@ -29,7 +31,7 @@ After having finished your task:
 
 13. Click "Delete Branch"
 
-#For design people:
+##For design people:
 
 Each time you have to start a task do:
 1. git checkout dev\_teamA (if you're already there, not needed)
