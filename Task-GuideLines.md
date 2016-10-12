@@ -1,4 +1,16 @@
-##For programmers:
+#Issues
+
+1. Create an issue of the task (also add description)
+
+2. Put the Label of your corresponding team
+
+3. Put Milestone of the corresponding team
+
+4. Put the issue in the Kanban of your team (Projects tab)
+
+#Git
+
+###For programmers:
 
 Each time you have to start a task do:
 
@@ -38,7 +50,7 @@ After having finished your task:
 
 13. Click "Delete Branch"
 
-##For design people:
+###For design people:
 
 Each time you have to start a task do:
 
