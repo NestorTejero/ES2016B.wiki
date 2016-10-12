@@ -14,7 +14,7 @@
 
 Each time you have to start a task do:
 
-1. git checkout dev\_programming (changes to branch dev\_programming)
+1. git checkout dev (changes to branch dev)
 
 2. git checkout -b name\_of\_task (creates new branch called name\_of\_task and changes to it)
 
@@ -24,13 +24,13 @@ Each time you have to start a task do:
 
 After having finished your task:
 
-1. git checkout dev\_programming
+1. git checkout dev
 
 1. git pull
 
 1. git checkout name\_of\_task
 
-4. git merge dev\_programming (joins changes of dev\_programming with name_\of\_task)
+4. git merge dev (joins changes of dev with name_\of\_task)
 
 5. Solve conflicts using a mergetool or as you wish
 
@@ -38,7 +38,7 @@ After having finished your task:
 
 7. Click "New Pull Request"
 
-8. base : dev\_programming ... compare : name\_of\_task
+8. base : dev ... compare : name\_of\_task
 
 9. Click "Create pull request" (Write some comments if you want to)
 
@@ -49,13 +49,3 @@ After having finished your task:
 12. Click "Squash and Merge" + edit commit message + click "Confirm Squash and Merge"
 
 13. Click "Delete Branch"
-
-###For design people:
-
-Each time you have to start a task do:
-
-1. git checkout dev\_teamA (if you're already there, not needed)
-
-2. Do your stuff in Blender and place them in folder Models
-
-3. Commit and Push as needed
