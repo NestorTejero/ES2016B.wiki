@@ -42,7 +42,7 @@ After having finished your task:
 
 9. Click "Create pull request" (Write some comments if you want to)
 
-10. [OPTIONAL] Wait for someone to accept your pull request (sharing guilt with the one who accepted 😸)
+10. Wait for someone to accept your pull request (sharing guilt with the one who accepted 😸) [To accept others' pull requests, you must enter the pull request and comment with approve]
 
 11. [IMPORTANT] After Travis finished its checks, there'll be a button that says "Merge pull request", **click the arrow on its side** and select "Squash and Merge".
 
