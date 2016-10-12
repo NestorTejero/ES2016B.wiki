@@ -35,6 +35,7 @@ After having finished your task:
 ##For design people:
 
 Each time you have to start a task do:
+
 1. git checkout dev\_teamA (if you're already there, not needed)
 
 2. Do your stuff in Blender and place them in folder Models
