@@ -6,3 +6,4 @@
 - [Design notes](Design notes)
 - [Product backlog](Product backlog)
  * [Backlog Sprint 1](Backlog Sprint 1)
+- [Task GuideLines](Task-GuideLines)
