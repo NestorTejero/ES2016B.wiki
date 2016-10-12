@@ -11,6 +11,7 @@ Each time you have to start a task do: [pasito a pasito]
 ***
 
 After having finished your task:
+
 4. git merge dev\_programming (if not on branch name\_of\_task, do git checkout name\_of\_task)
 
 5. Solve conflicts using a mergetool or as you wish
