@@ -1,6 +1,6 @@
 ##For programmers:
 
-Each time you have to start a task do: [pasito a pasito]
+Each time you have to start a task do:
 
 1. git checkout dev\_programming (changes to branch dev\_programming)
 
