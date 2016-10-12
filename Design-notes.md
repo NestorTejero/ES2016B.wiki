@@ -14,7 +14,7 @@ Game based Tower Defense. In our case, the [tower defense](https://en.wikipedia.
 
 
 #### Defenders - Towers
-Ranged (Close Medium an High Range)
+Ranged (Close, Medium and Far Ranges)
 * 	Attack Types (One Target,Area Attack)
 * 	Attack Speed (Low, Medium, High)
 * 	If tower can be leveled up, level up all the basic stats
