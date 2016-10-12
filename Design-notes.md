@@ -6,21 +6,23 @@ To be defined
 ## Theme:
 Game based Tower Defense. In our case, the [tower defense](https://en.wikipedia.org/wiki/Tower_defense) is the building [Edifici Històric of the Universitat de Barcelona](https://ca.wikipedia.org/wiki/Edifici_hist%C3%B2ric_de_la_Universitat_de_Barcelona), in Plaça Universitat, Barcelona.
 
-#### Attackers - Weapons
-By Order of priority:
+#### Attack Units
+ Professor - paper with F written on it (Melee) (Hight HP, Medium Speed,High Attack,High Cost)
+ Manifestant - Banner (pancarta) (Melee) (Low HP,High Speed,High Attack,Low Cost)
+ Angry Student - iPhone (Ranged) (High Speed Low HP, Medium Atack,Low Cost)
+ Freshman - Calculator  (Ranged) (Low  Speed, High HP, High Attack,Medium Cost)
 
-1. Manifestant - Banner (pancarta) (Melee)
-2. Angry Student - iPhone (Long-range)
-3. Exchange Student - Barril de cerveza (Area, slow attack)
-4. ...
 
-#### Defenders - Weapons
+#### Defenders - Towers
 By order of priority:
+Ranged (Close Medium an High Range)
+	Attack Types (One Target,Area Attack)
+	Attack Speed (Low, Medium, High)
+	If tower can be leveled up, level up all the basic stats
+	Make 4 or so types of towers using Options Above, 
+	For start we need only two 3d models fot tower, and modify the 3d models slightly when leveeling Up
+	Towers use Autoaim system
 
-1. Freshman - Calculator (Suicide)
-2. Janitor - Mop (Melee)
-3. Professor - paper with F written on it (as in failed) (Long-range)
-4. ...
 
 #### Building
 1. Edifici Històric, Universitat de Barcelona
