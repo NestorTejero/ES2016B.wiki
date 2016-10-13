@@ -71,6 +71,6 @@ Here, you can click on the + button that appears when moving the mouse over a li
 
 * When creating a PR make a link to the issue by typing #issue_number , so that everyone will know what the task was about before reviewing.
 
-* When creating the PR, designers MUST include an image of the model they are about the push.
+* When creating the PR, designers **MUST include an image** of the model they are about the push.
 
 * In your case, you can comment generally on the initial page of the pull request, since design files are all binary.
