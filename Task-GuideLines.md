@@ -10,11 +10,11 @@
 
 #Git
 
-###For programmers:
-
 Each time you have to start a task do:
 
 1. git checkout dev (changes to branch dev)
+
+1. git pull
 
 2. git checkout -b name\_of\_task (creates new branch called name\_of\_task and changes to it)
 
