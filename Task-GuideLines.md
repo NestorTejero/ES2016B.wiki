@@ -42,7 +42,7 @@ After having finished your task:
 
 8. base : dev ... compare : name\_of\_task
 
-9. Click "Create pull request" (Write some comments to the pull request - see "About Pull Requests")
+9. Click "Create pull request" (Write some comments to the pull request - see [Pull Request Guidelines](Pull-Request-GuideLines))
 
 10. [IMPORTANT] Wait for someone to accept your pull request and fix everything that's commented on your code.
 
