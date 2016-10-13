@@ -9,6 +9,7 @@ Let's make the Edifici Històric de la UB be the tower to defense!
  * [Backlog Sprint 1](Backlog Sprint 1)
 * [Design notes](Design notes)
 * [Task GuideLines](Task-GuideLines)
+* [About Pull Requests(PR)](About-Pull-Requests-(PR))
 
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
