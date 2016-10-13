@@ -24,6 +24,8 @@ Each time you have to start a task do:
 
 After having finished your task:
 
+1. Move task to corresponding place of Kanban in the GitHub interface
+
 1. git checkout dev
 
 1. git pull
@@ -50,4 +52,4 @@ After having finished your task:
 
 13. Click "Delete Branch"
 
-14. You're done! Yay!
+14. Move issue to done in the Kanban and close it.
