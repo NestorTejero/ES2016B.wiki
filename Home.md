@@ -26,6 +26,6 @@ Let's make the Edifici Històric de la UB be the tower to defense!
 * Slack: https://github.com/integrations/slack
 * [GitHub as a workflow](http://hugogiraudel.com/2015/08/13/github-as-a-workflow/)
 
-### Christian notes
+### Student notes
 * [Task GuideLines](Task-GuideLines)
 * [Pull Request GuideLines](Pull-Request-GuideLines)
