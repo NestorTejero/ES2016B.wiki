@@ -8,8 +8,6 @@ Let's make the Edifici Històric de la UB be the tower to defense!
 * [Product backlog](Product backlog)
  * [Backlog Sprint 1](Backlog Sprint 1)
 * [Design notes](Design notes)
-* [Task GuideLines](Task-GuideLines)
-* [Pull Request GuideLines](Pull-Request-GuideLines)
 
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
@@ -27,3 +25,7 @@ Let's make the Edifici Històric de la UB be the tower to defense!
 * Travis for Unity continuous integration: https://github.com/gpascualg/Travis4Unity based on [Customizing the Build](https://docs.travis-ci.com/user/customizing-the-build/).
 * Slack: https://github.com/integrations/slack
 * [GitHub as a workflow](http://hugogiraudel.com/2015/08/13/github-as-a-workflow/)
+
+### Christian notes
+* [Task GuideLines](Task-GuideLines)
+* [Pull Request GuideLines](Pull-Request-GuideLines)
