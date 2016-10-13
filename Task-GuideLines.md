@@ -24,7 +24,7 @@ Each time you have to start a task do:
 
 After having finished your task:
 
-1. Move task to corresponding place of Kanban in the Projects tab
+1. Move task to corresponding place of Kanban in the Projects tab inside our project in the GitHub webpage
 
 1. git checkout dev
 
