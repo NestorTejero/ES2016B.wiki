@@ -1,6 +1,6 @@
 #General considerations
 
-* When a PR is created, **most members of the corresponding team** (let's say 2-3 people) SHOULD accept the code/design that is about to be merged. Review the code/design, don't just accept the PR blindly. Otherwise, if faulty code/design is pushed, the **accepter shares guilt with the coder/designer** of the feature. Keep that in mind.
+* When a PR is created, **most members of the corresponding team** (let's say 2-3 people) should accept the code/design that is about to be merged. Review the code/design, don't just accept the PR blindly. Otherwise, if faulty code/design is pushed, the **accepter shares guilt with the coder/designer** of the feature. Keep that in mind.
 
 * While there are open reviews, no one should accept the PR.
 
