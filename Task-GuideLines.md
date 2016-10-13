@@ -32,7 +32,7 @@ After having finished your task:
 
 1. git checkout name\_of\_task
 
-4. git merge dev (joins changes of dev with name_\of\_task)
+4. git merge dev (joins changes of dev with name\_of\_task)
 
 5. Solve conflicts using a mergetool or as you wish
 
