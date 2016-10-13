@@ -18,7 +18,7 @@ Each time you have to start a task do:
 
 2. git checkout -b name\_of\_task (creates new branch called name\_of\_task and changes to it)
 
-3. Do task. All commits and push go on that branch
+3. Do task. All commits and push go on that branch (git push origin name\_of\_task)
 
 ***
 
