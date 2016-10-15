@@ -48,6 +48,8 @@ After having finished your task:
 
 11. [IMPORTANT] After Travis finished its checks, there'll be a button that says "Merge pull request", **click the arrow on its side** and select "Squash and Merge".
 
+11. If someone has made changes since you created the pull request on dev branch, you might have to fix the conflicts before it lets you merge. If the conflicts can be fixed easily there'll be a button "Update Branch". Press it.
+
 12. Click "Squash and Merge" + edit commit message + click "Confirm Squash and Merge"
 
 13. Click "Delete Branch"
