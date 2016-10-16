@@ -38,6 +38,8 @@ After having finished your task:
 
 6. git push origin name\_of\_task
 
+6. [DESIGNERS] Open Unity to generate .meta files of your models. No need to do anything, just open the project, Unity will do everything for you. After that add all the generated .meta files with "git add .", commit everything and push it again to name\_of\_task 
+
 6. Go to GitHub webpage, inside our repo click "Pull Requests"
 
 7. Click "New Pull Request"
