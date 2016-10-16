@@ -44,11 +44,11 @@ After having finished your task:
 
 7. Click "New Pull Request"
 
-8. base : dev ... compare : name\_of\_task
+8. [IMPORTANT] **base : dev **... compare : name\_of\_task
 
 9. Click "Create pull request" (Write some comments to the pull request - see [Pull Request Guidelines](Pull-Request-GuideLines))
 
-10. [IMPORTANT] Wait for someone to accept your pull request and fix everything that's commented on your code.
+10. Wait for someone to accept your pull request and fix everything that's commented on your code.
 
 11. [IMPORTANT] After Travis finished its checks, there'll be a button that says "Merge pull request", **click the arrow on its side** and select "Squash and Merge".
 
