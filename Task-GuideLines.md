@@ -24,7 +24,7 @@ Each time you have to start a task do:
 
 After having finished your task:
 
-1. Move task to corresponding place in the Projects tab 
+1. Move task to corresponding place in the Projects tab
 
 1. git checkout dev
 
@@ -35,6 +35,8 @@ After having finished your task:
 4. git merge dev (joins changes of dev with name\_of\_task)
 
 5. Solve conflicts using a mergetool or as you wish
+
+6. git push origin name\_of\_task
 
 6. Go to GitHub webpage, inside our repo click "Pull Requests"
 
