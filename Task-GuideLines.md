@@ -44,7 +44,7 @@ After having finished your task:
 
 7. Click "New Pull Request"
 
-8. [IMPORTANT] **base : dev **... compare : name\_of\_task
+8. [IMPORTANT] **base : dev** ... compare : name\_of\_task
 
 9. Click "Create pull request" (Write some comments to the pull request - see [Pull Request Guidelines](Pull-Request-GuideLines))
 
