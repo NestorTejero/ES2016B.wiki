@@ -38,7 +38,7 @@ After having finished your task:
 
 6. git push origin name\_of\_task
 
-6. [DESIGNERS] Open Unity to generate .meta files of your models. Import the model, if the textures don't appear import the texture files and then go to material and click the circle with the option "Albedo", and select the texture for that material. After that add all the generated .meta files with "git add .", commit everything and push it again to name\_of\_task 
+6. [DESIGNERS] Open Unity to generate .meta files of your models. If the textures aren't assigned to material, go to the material that needs the texture and click the circle with the option "Albedo", then you can select the texture for that material. After that add all the generated .meta files with "git add .", commit everything and push it again to name\_of\_task 
 
 6. Go to GitHub webpage, inside our repo click "Pull Requests"
 
