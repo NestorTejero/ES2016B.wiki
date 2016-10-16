@@ -8,15 +8,17 @@
 
 ###Programmers PR
 
-* When creating a PR make a link to the issue by typing #issue_number , so that everyone will know what the task was about before reviewing.
+* When creating a PR make a link to the issue by typing #issue_number in the PR description, so that everyone will know what the task was about before reviewing.
 
 * To see changed files and comment on specific lines of code, go to PR, click "Files Changed". 
 Here, you can click on the + button that appears when moving the mouse over a line of code to add your comments (and creating a review).
 
+* If you have touched a scene and it is visually different, include an image of the change in the description of the PR.
+
 ###Designers PR
 
-* When creating a PR make a link to the issue by typing #issue_number , so that everyone will know what the task was about before reviewing.
+* When creating a PR make a link to the issue by typing #issue_number in the PR description, so that everyone will know what the task was about before reviewing.
 
 * When creating the PR, designers **MUST include an image** of the model they are about the push. To include the image you can drag and drop it in the text box.
 
-* In your case, you can comment generally on the initial page of the pull request, since design files are all binary.
+* In your case, you can only comment generally on the initial page of the pull request, since design files are all binary.
