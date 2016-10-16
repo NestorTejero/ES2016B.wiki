@@ -48,6 +48,10 @@ After having finished your task:
 
 9. Click "Create pull request" (Write some comments to the pull request - see [Pull Request Guidelines](Pull-Request-GuideLines))
 
+10. Go to "Files Changed" and there's a dropdown with the list of files. Did you change all these files? If not, check first if you're merging against dev or master (should be dev). 
+
+11. [NOTE] If you're merging against dev and you see files that you didn't really change, don't worry. Grab terminal and type "git reset dev -- pathToFileThatShouldntBePushed". Do this for all the files you didn't think you changed (you can also reset whole folders to shorten your work)
+
 10. Wait for someone to accept your pull request and fix everything that's commented on your code.
 
 11. [IMPORTANT] After Travis finished its checks, there'll be a button that says "Merge pull request", **click the arrow on its side** and select "Squash and Merge".
