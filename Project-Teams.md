@@ -71,7 +71,7 @@
 | Name          | user           | rol  | slack user |
 | ------------- |:-------------:| :-----:|:-----:|
 | Campos Martin Victor|vcampoma7|programmer||
-| Fernandez Palomo iñaki|ifernapa10|programmer||
+| Fernandez Palomo Iñaki|ifernapa10|programmer||
 | Morales Osorio Irene|ire925|programmer||
 | Gifre Rosales Joaquim|quimix93|programmer||
 |Torres Salido Jordi|majosa|designer||
