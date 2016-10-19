@@ -9,6 +9,10 @@ Scrum master: Soler Christian Jose
 * ...
 
 **Story #3 As a player I want a tower to defense.**
+* Tower attack
+* ...
+
+**#5 As a Game Designer I want to have different resources to create new unities.**
 * Create new towers
 * ...
 
