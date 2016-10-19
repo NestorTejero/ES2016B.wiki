@@ -34,19 +34,26 @@ Scrum master: Domenech Miro Judit
 # TEAM B
 Scrum master: Ubeda Martinez Iñaki
 
+**Story #1 As a player I want to place units in order to beat the enemy units.**
+* [#39](https://github.com/NestorTejero/ES2016B/issues/39) Unit Spawn Logic - @niko277
+* [#48](https://github.com/NestorTejero/ES2016B/issues/48) Navigation System - @kkaren
+* [#86](https://github.com/NestorTejero/ES2016B/issues/86) Unitshoot - @sashadgt
+
+**Story #3 As a player I want a tower to defense**
+* [#36](https://github.com/NestorTejero/ES2016B/issues/36) Weapon Logic - @kkaren
 * [#40](https://github.com/NestorTejero/ES2016B/issues/40) Dummy Objects and dummy terrain - @iubeda
+* [#40](https://github.com/NestorTejero/ES2016B/issues/40) Dummy for scripting - @solero93
+
+**#5 As a Game Designer I want to have different resources to create new unities.**
+* [#34](https://github.com/NestorTejero/ES2016B/issues/34) Click Logic - @sashadgt
+* [#54](https://github.com/NestorTejero/ES2016B/issues/54) Upgrade / Repair Logic - @solero93
+
+
 * [#31](https://github.com/NestorTejero/ES2016B/issues/31) Class diagram - @solero93
 * [#32](https://github.com/NestorTejero/ES2016B/issues/32) Create base classes - @solero93
 * [#33](https://github.com/NestorTejero/ES2016B/issues/33) Create terrain - @iubeda
-* [#34](https://github.com/NestorTejero/ES2016B/issues/34) Click Logic - @sashadgt
-* [#36](https://github.com/NestorTejero/ES2016B/issues/36) Weapon Logic - @kkaren
 * [#38](https://github.com/NestorTejero/ES2016B/issues/38) Win-Lose - @joanbenito
-* [#39](https://github.com/NestorTejero/ES2016B/issues/39) Unit Spawn Logic - @niko277
-* [#40](https://github.com/NestorTejero/ES2016B/issues/40) Dummy for scripting - @solero93
-* [#48](https://github.com/NestorTejero/ES2016B/issues/48) Navigation System - @kkaren
-* [#54](https://github.com/NestorTejero/ES2016B/issues/54) Upgrade / Repair Logic - @solero93
 * [#59](https://github.com/NestorTejero/ES2016B/issues/59) General Game design - @sashadgt
-* [#86](https://github.com/NestorTejero/ES2016B/issues/86) Unitshoot - @sashadgt
 * [#95](https://github.com/NestorTejero/ES2016B/issues/95) Move stuff to TestScene - @kkaren
 
 # TEAM C
