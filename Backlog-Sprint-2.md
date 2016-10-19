@@ -16,5 +16,9 @@ Scrum master: Soler Christian Jose
 * Create new towers
 * ...
 
+**Story #6 As a Game Designer I want several maps of different difficulty**
+* New map, like pl.universitat (?)
+* ...
+
 # TEAM C
 Scrum master: Fernandez Palomo Iñaki
