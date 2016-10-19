@@ -12,7 +12,7 @@ Scrum master: Soler Christian Jose
 * Tower attack
 * ...
 
-**#5 As a Game Designer I want to have different resources to create new unities.**
+**Story #5 As a Game Designer I want to have different resources to create new unities.**
 * Create new towers
 * ...
 
