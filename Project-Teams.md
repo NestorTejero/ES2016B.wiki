@@ -44,7 +44,7 @@
 | Danylenko Oleksandr|sashadgt|programmer||
 | Samso Muñoz Karen|kkaren|programmer||
 |Pascual Miralles Nicolas|niko227|programmer||
-| Benito Martinez Joan|JoanBenito|programmer||
+| Benito Martinez Joan|JoanBenito|programmer|| joanbenito
 
 
 # TEAM C
