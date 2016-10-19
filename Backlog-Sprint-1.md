@@ -29,7 +29,26 @@ Valoreu quantes hores pot significar una tasca determinada i poseu tantes tasque
 Pot ajudar-vos editar la pàgina de _Product backlog_ creant una subsecció per cada equip on anar desglossant les èpiques en històries.
 
 # TEAM A
-Scrum master: Domenech Miro Judit
+Scrum master: Domenech Miro Judit 
+[Sprint 1 Project Team A](https://github.com/NestorTejero/ES2016B/projects/4)
+
+**Story #1 As a player I want to place units in order to beat the enemy units
+* #23 Crear torres @jesusleon1995
+**Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016. 
+* #21 Crear Edifici UB @pauortega
+* #20 Crear personaje janitor @stefanlonn
+* #19 Crear personaje manifestant @jdomenmi7
+* #18 Crear personaje freshman @jdomenmi7
+* #25 Crear personaje professor @vfernaco
+* #17 Crear personaje angry Student @stefanlonn
+* #24 Crear personaje Exchange Student @jesusleon1995
+* #22 Crear Campus Nord @vfernaco
+* #29 Crear Barril de cervesa (arma) @jesusleon1995
+* #28 Crear calculadora (arma) @pauortega
+* #27 Crear iPhone (arma) @pauortega
+** Other Issues
+* #67 Organize models into folders @jesusleon1995
+
 
 # TEAM B
 Scrum master: Ubeda Martinez Iñaki
