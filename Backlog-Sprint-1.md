@@ -35,7 +35,7 @@ Scrum master: Domenech Miro Judit
 **Story #1 As a player I want to place units in order to beat the enemy units**
 * [#23](https://github.com/NestorTejero/ES2016B/issues/23) Crear torres @jesusleon1995
 
-** Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016. **
+**Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
 * [#21](https://github.com/NestorTejero/ES2016B/issues/21) Crear Edifici UB @pauortega
 * [#20](https://github.com/NestorTejero/ES2016B/issues/20) Crear personaje janitor @stefanlonn
 * [#19](https://github.com/NestorTejero/ES2016B/issues/19) Crear personaje manifestant @jdomenmi7
@@ -48,7 +48,7 @@ Scrum master: Domenech Miro Judit
 * [#28](https://github.com/NestorTejero/ES2016B/issues/28) Crear calculadora (arma) @pauortega
 * [#27](https://github.com/NestorTejero/ES2016B/issues/27) Crear iPhone (arma) @pauortega
 
-** Other Issues**
+**Other Issues**
 * [#67](https://github.com/NestorTejero/ES2016B/issues/67) Organize models into folders @jesusleon1995
 
 
