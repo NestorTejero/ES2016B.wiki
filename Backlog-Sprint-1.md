@@ -32,22 +32,22 @@ Pot ajudar-vos editar la pàgina de _Product backlog_ creant una subsecció per 
 Scrum master: Domenech Miro Judit 
 [Sprint 1 Project Team A](https://github.com/NestorTejero/ES2016B/projects/4)
 
-**Story #1 As a player I want to place units in order to beat the enemy units
-* #23 Crear torres @jesusleon1995
-**Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016. 
-* #21 Crear Edifici UB @pauortega
-* #20 Crear personaje janitor @stefanlonn
-* #19 Crear personaje manifestant @jdomenmi7
-* #18 Crear personaje freshman @jdomenmi7
-* #25 Crear personaje professor @vfernaco
-* #17 Crear personaje angry Student @stefanlonn
-* #24 Crear personaje Exchange Student @jesusleon1995
-* #22 Crear Campus Nord @vfernaco
-* #29 Crear Barril de cervesa (arma) @jesusleon1995
-* #28 Crear calculadora (arma) @pauortega
-* #27 Crear iPhone (arma) @pauortega
+** Story #1 As a player I want to place units in order to beat the enemy units
+* [#23](https://github.com/NestorTejero/ES2016B/issues/23) Crear torres @jesusleon1995
+** Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016. 
+* [#21](https://github.com/NestorTejero/ES2016B/issues/21) Crear Edifici UB @pauortega
+* [#20](https://github.com/NestorTejero/ES2016B/issues/20) Crear personaje janitor @stefanlonn
+* [#19](https://github.com/NestorTejero/ES2016B/issues/19) Crear personaje manifestant @jdomenmi7
+* [#18](https://github.com/NestorTejero/ES2016B/issues/18) Crear personaje freshman @jdomenmi7
+* [#25](https://github.com/NestorTejero/ES2016B/issues/25) Crear personaje professor @vfernaco
+* [#17](https://github.com/NestorTejero/ES2016B/issues/17) Crear personaje angry Student @stefanlonn
+* [#24](https://github.com/NestorTejero/ES2016B/issues/24) Crear personaje Exchange Student @jesusleon1995
+* [#22](https://github.com/NestorTejero/ES2016B/issues/22) Crear Campus Nord @vfernaco
+* [#29](https://github.com/NestorTejero/ES2016B/issues/29) Crear Barril de cervesa (arma) @jesusleon1995
+* [#28](https://github.com/NestorTejero/ES2016B/issues/28) Crear calculadora (arma) @pauortega
+* [#27](https://github.com/NestorTejero/ES2016B/issues/27) Crear iPhone (arma) @pauortega
 ** Other Issues
-* #67 Organize models into folders @jesusleon1995
+* [#67](https://github.com/NestorTejero/ES2016B/issues/67) Organize models into folders @jesusleon1995
 
 
 # TEAM B
