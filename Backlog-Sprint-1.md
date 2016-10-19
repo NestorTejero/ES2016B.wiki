@@ -44,11 +44,11 @@ Scrum master: Ubeda Martinez Iñaki
 * [#40](https://github.com/NestorTejero/ES2016B/issues/40) Dummy Objects and dummy terrain - @iubeda
 * [#40](https://github.com/NestorTejero/ES2016B/issues/40) Dummy for scripting - @solero93
 
-**#5 As a Game Designer I want to have different resources to create new unities.**
+**Story #5 As a Game Designer I want to have different resources to create new unities.**
 * [#34](https://github.com/NestorTejero/ES2016B/issues/34) Click Logic - @sashadgt
 * [#54](https://github.com/NestorTejero/ES2016B/issues/54) Upgrade / Repair Logic - @solero93
 
-
+**General issues **
 * [#31](https://github.com/NestorTejero/ES2016B/issues/31) Class diagram - @solero93
 * [#32](https://github.com/NestorTejero/ES2016B/issues/32) Create base classes - @solero93
 * [#33](https://github.com/NestorTejero/ES2016B/issues/33) Create terrain - @iubeda
