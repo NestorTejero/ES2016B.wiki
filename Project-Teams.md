@@ -12,9 +12,9 @@
 
 | Name          | user           | rol  | slack user |
 | ------------- |:-------------:|:-----:|:-----:|
-| Domenech Miro Judit|jdomenmi7|designer||jdomenmi7
-| Fernandez Coderch Victor|vfernaco|designer||vfernaco8
-| Juan San Martín Jesus|jesusleon1995|designer||
+| Domenech Miro Judit|jdomenmi7|designer|jdomenmi7|
+| Fernandez Coderch Victor|vfernaco|designer|vfernaco8|
+| Juan San Martín Jesus|jesusleon1995|designer|jesusleon1995|
 | Lönn Stefan Rolf|stefanlonn|designer||
 | Ortega Garcia Pau|pauortega|designer||
 | <s>Cardona Mari Sonia</s>||||
