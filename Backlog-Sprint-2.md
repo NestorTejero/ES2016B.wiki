@@ -5,7 +5,7 @@ Scrum master: Fernandez Coderch Victor
 Scrum master: Soler Christian Jose
 
 **Story #1 As a player I want to place units in order to beat the enemy units**
-* IA
+* IA / pathfinding
 * ...
 
 **Story #3 As a player I want a tower to defense.**
@@ -13,7 +13,8 @@ Scrum master: Soler Christian Jose
 * ...
 
 **Story #5 As a Game Designer I want to have different resources to create new unities.**
-* Create new towers
+* Create new tower
+* Upgrade toweer (?)
 * ...
 
 **Story #6 As a Game Designer I want several maps of different difficulty**
@@ -22,3 +23,7 @@ Scrum master: Soler Christian Jose
 
 # TEAM C
 Scrum master: Fernandez Palomo Iñaki
+
+**Story #4 As a player I want a HUD display to see my team status. TEAM C**
+* Redesign menu
+* ...
