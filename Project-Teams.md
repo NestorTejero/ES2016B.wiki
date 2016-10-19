@@ -15,8 +15,8 @@
 | Domenech Miro Judit|jdomenmi7|designer|jdomenmi7|
 | Fernandez Coderch Victor|vfernaco|designer|vfernaco8|
 | Juan San Martín Jesus|jesusleon1995|designer|jesusleon1995|
-| Lönn Stefan Rolf|stefanlonn|designer||
-| Ortega Garcia Pau|pauortega|designer||
+| Lönn Stefan Rolf|stefanlonn|designer|stefanlonn|
+| Ortega Garcia Pau|pauortega|designer|pauortega|
 | <s>Cardona Mari Sonia</s>||||
 
 # TEAM B
