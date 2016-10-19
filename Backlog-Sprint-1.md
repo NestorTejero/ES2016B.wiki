@@ -32,9 +32,9 @@ Pot ajudar-vos editar la pàgina de _Product backlog_ creant una subsecció per 
 Scrum master: Domenech Miro Judit 
 [Sprint 1 Project Team A](https://github.com/NestorTejero/ES2016B/projects/4)
 
-** Story #1 As a player I want to place units in order to beat the enemy units
+** Story #1 As a player I want to place units in order to beat the enemy units**
 * [#23](https://github.com/NestorTejero/ES2016B/issues/23) Crear torres @jesusleon1995
-** Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016. 
+** Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016. **
 * [#21](https://github.com/NestorTejero/ES2016B/issues/21) Crear Edifici UB @pauortega
 * [#20](https://github.com/NestorTejero/ES2016B/issues/20) Crear personaje janitor @stefanlonn
 * [#19](https://github.com/NestorTejero/ES2016B/issues/19) Crear personaje manifestant @jdomenmi7
