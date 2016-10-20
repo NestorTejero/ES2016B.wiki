@@ -79,3 +79,23 @@ Scrum master: Ubeda Martinez Iñaki
 
 # TEAM C
 Scrum master: Campos Martin Victor
+
+**Story #1 As a player I want to be able to select different difficulties and options.**
+* [#5](https://github.com/NestorTejero/ES2016B/issues/5) Initial Menu - @ire925
+* [#6](https://github.com/NestorTejero/ES2016B/issues/6) Creation Scene Difficulty - @ire925
+
+**Story #2 As a player I want to have an eagle vision.**
+* [#10](https://github.com/NestorTejero/ES2016B/issues/10) Simple cam - @quimix93
+
+**Story #3 As a player I want to hear the sound effects and music.**
+* [#13](https://github.com/NestorTejero/ES2016B/issues/13) Intro and Main Music - @vcampoma7
+* [#12](https://github.com/NestorTejero/ES2016B/issues/12) Sound FX - @vcampoma7
+
+**Story #4 As a designer I want to have a nice looking HUD.**
+* [#9](https://github.com/NestorTejero/ES2016B/issues/9) Connect HUD to the Game - @ifernapa10
+* [#8](https://github.com/NestorTejero/ES2016B/issues/8) HUD Structure - @majosa
+
+**General issues **
+* [#11](https://github.com/NestorTejero/ES2016B/issues/11) Map Illumination - @quimix93
+* [#7](https://github.com/NestorTejero/ES2016B/issues/7) Main Menu InGame - @JMeyerr
+
