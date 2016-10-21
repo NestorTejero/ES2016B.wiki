@@ -1,7 +1,7 @@
 # TEAM A
 Scrum master: Fernandez Coderch Victor
 
-**As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
+**Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
 * Design of damage, scaling, animations in unity (integration) "janitor"
 * Design of damage, scaling, animations in unity (integration) "manifestant"
 * Design of damage, scaling, animations in unity (integration) "freshman"
