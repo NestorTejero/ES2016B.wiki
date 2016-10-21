@@ -21,7 +21,7 @@ Scrum master: Fernandez Coderch Victor
 * Mat chaos solve
 
 # TEAM B
-Scrum master: Soler Christian Jose
+Scrum master: Joan Benito
 
 **Story #1 As a player I want to place units in order to beat the enemy units**
 * IA / pathfinding
