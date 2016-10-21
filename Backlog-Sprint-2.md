@@ -8,13 +8,15 @@ Scrum master: Fernandez Coderch Victor
 * Design of damage, scaling, animations in unity (integration) "professor"
 * Design of damage, scaling, animations in unity (integration) "angry Student"
 * Design of damage, scaling, animations in unity (integration) "Exchange Student"
-* Design of damage ub
-* Design of damage big turret
-* Design of stuff on map
-* Design of turrets
 * Design of  test for professor (weapon)
 * Design of pancarta (weapon)
 * Animations of professor (integration + design) 
+* Design of stuff on map
+
+**Story #3 As a player I want a tower to defense.**
+* Design of damage ub
+* Design of damage big turret
+* Design of turrets
 * Restrict number of polygons
 * Mat chaos solve
 
