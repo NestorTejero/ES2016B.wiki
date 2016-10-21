@@ -1,6 +1,23 @@
 # TEAM A
 Scrum master: Fernandez Coderch Victor
 
+**As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
+* Design of damage, scaling, animations in unity (integration) "janitor"
+* Design of damage, scaling, animations in unity (integration) "manifestant"
+* Design of damage, scaling, animations in unity (integration) "freshman"
+* Design of damage, scaling, animations in unity (integration) "professor"
+* Design of damage, scaling, animations in unity (integration) "angry Student"
+* Design of damage, scaling, animations in unity (integration) "Exchange Student"
+* Design of damage ub
+* Design of damage big turret
+* Design of stuff on map
+* Design of turrets
+* Design of  test for professor (weapon)
+* Design of pancarta (weapon)
+* Animations of professor (integration + design) 
+* Restrict number of polygons
+* Mat chaos solve
+
 # TEAM B
 Scrum master: Soler Christian Jose
 
