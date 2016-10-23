@@ -43,7 +43,7 @@
 | Soler Christian Jose|solero93|programmer||
 | Danylenko Oleksandr|sashadgt|programmer|sashadgt|
 | Samso Muñoz Karen|kkaren|programmer||
-|Pascual Miralles Nicolas|niko227|programmer||
+|Pascual Miralles Nicolas|niko227|programmer|npascumi7||
 | Benito Martinez Joan|JoanBenito|programmer|joanbenito||
 
 
