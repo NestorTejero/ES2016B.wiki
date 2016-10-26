@@ -2,12 +2,12 @@
 Scrum master: Fernandez Coderch Victor
 
 **Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
-* Design of damage, scaling, animations in unity (integration) "janitor"
-* Design of damage, scaling, animations in unity (integration) "manifestant"
-* Design of damage, scaling, animations in unity (integration) "freshman"
-* Design of damage, scaling, animations in unity (integration) "professor"
-* Design of damage, scaling, animations in unity (integration) "angry Student"
-* Design of damage, scaling, animations in unity (integration) "Exchange Student"
+* #110 Design of damage, scaling, animations in unity (integration) "Janitor" @stefanlonn 6h
+* #119 Design of damage, scaling, animations in unity (integration) "Manifestant" @jdomenmi7 6h
+* #120 Design of damage, scaling, animations in unity (integration) "Freshman" @jdomenmi7 6h
+* #121 Design of damage, scaling, animations in unity (integration) "Professor" @vfernaco 6h
+* #122 Design of damage, scaling, animations in unity (integration) "Angry Student" @stefanlonn 6h
+* #123 Design of damage, scaling, animations in unity (integration) "Exchange Student" @jesusleon1995 6h
 * Design of  test for professor (weapon)
 * Design of pancarta (weapon)
 * Animations of professor (integration + design) 
