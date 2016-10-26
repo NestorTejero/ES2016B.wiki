@@ -13,8 +13,9 @@ Scrum master: Fernandez Coderch Victor
 * Design of stuff on map
 
 **Story #3 As a player I want a tower to defense.**
-* Design of damage ub
-* Design of damage big turret
+* [#113](https://github.com/NestorTejero/ES2016B/issues/113) Design of damage mid life for ub @pauortega 5h
+* [#112](https://github.com/NestorTejero/ES2016B/issues/112) Design of damage low life for ub @pauortega 5h
+* Design of damage big turret 
 * Design of turrets
 * Restrict number of polygons
 * Mat chaos solve
