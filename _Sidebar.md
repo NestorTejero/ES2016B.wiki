@@ -9,3 +9,4 @@
  * [Backlog Sprint 2](Backlog Sprint 2)
 - [Task GuideLines](Task-GuideLines)
 - [Pull Request GuideLines](Pull-Request-GuideLines)
+- [Code Review](Code Review)
