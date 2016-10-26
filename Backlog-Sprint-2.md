@@ -2,12 +2,12 @@
 Scrum master: Fernandez Coderch Victor
 
 **Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
-* #110 Design of damage, scaling, animations in unity (integration) "Janitor" @stefanlonn 6h
-* #119 Design of damage, scaling, animations in unity (integration) "Manifestant" @jdomenmi7 6h
-* #120 Design of damage, scaling, animations in unity (integration) "Freshman" @jdomenmi7 6h
-* #121 Design of damage, scaling, animations in unity (integration) "Professor" @vfernaco 6h
-* #122 Design of damage, scaling, animations in unity (integration) "Angry Student" @stefanlonn 6h
-* #123 Design of damage, scaling, animations in unity (integration) "Exchange Student" @jesusleon1995 6h
+* [#110](https://github.com/NestorTejero/ES2016B/issues/110) Design of damage, scaling, animations in unity (integration) "Janitor" @stefanlonn 6h
+* [#119](https://github.com/NestorTejero/ES2016B/issues/119) Design of damage, scaling, animations in unity (integration) "Manifestant" @jdomenmi7 6h
+* [#120](https://github.com/NestorTejero/ES2016B/issues/120) Design of damage, scaling, animations in unity (integration) "Freshman" @jdomenmi7 6h
+* [#121](https://github.com/NestorTejero/ES2016B/issues/121) Design of damage, scaling, animations in unity (integration) "Professor" @vfernaco 6h
+* [#122](https://github.com/NestorTejero/ES2016B/issues/122) Design of damage, scaling, animations in unity (integration) "Angry Student" @stefanlonn 6h
+* [#123](https://github.com/NestorTejero/ES2016B/issues/123) Design of damage, scaling, animations in unity (integration) "Exchange Student" @jesusleon1995 6h
 * Design of  test for professor (weapon)
 * Design of pancarta (weapon)
 * Animations of professor (integration + design) 
