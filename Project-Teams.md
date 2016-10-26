@@ -72,7 +72,7 @@
 | ------------- |:-------------:| :-----:|:-----:|
 | Campos Martin Victor|vcampoma7|programmer||
 | Fernandez Palomo Iñaki|ifernapa10|programmer||
-| Morales Osorio Irene|ire925|programmer||
+| Morales Osorio Irene|ire925|programmer|ire925|
 | Gifre Rosales Joaquim|quimix93|programmer||
 |Torres Salido Jordi|majosa|designer||
 | Perarnau Meyer Josep|jmeyerr|programmer||
