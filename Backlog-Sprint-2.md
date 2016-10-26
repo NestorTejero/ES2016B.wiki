@@ -23,22 +23,14 @@ Scrum master: Fernandez Coderch Victor
 # TEAM B
 Scrum master: Joan Benito
 
-**Story #1 As a player I want to place units in order to beat the enemy units**
-* IA / pathfinding
-* ...
 
-**Story #3 As a player I want a tower to defense.**
-* Tower attack
-* ...
+* Create a different types of IA and unit spawn @Niko227 @JoanBenito -> 8h
+* Create a map version 2 @iubeda -> 8h
+* Define between waves logic @JoanBenito -> 4h
+* Refactor of receive damage / attack logic @kkaren -> 8h
+* Update class diagram @sashadgt @Solero93  -> 6h
 
-**Story #5 As a Game Designer I want to have different resources to create new unities.**
-* Create new tower
-* Upgrade toweer (?)
-* ...
 
-**Story #6 As a Game Designer I want several maps of different difficulty**
-* New map, like pl.universitat (?)
-* ...
 
 # TEAM C
 Scrum master: Fernandez Palomo Iñaki
