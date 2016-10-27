@@ -2,14 +2,14 @@
 Scrum master: Fernandez Coderch Victor
 
 **Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
-* [#110](https://github.com/NestorTejero/ES2016B/issues/110) Design of damage, scaling, animations in unity (integration) "Janitor" @stefanlonn 6h
-* [#119](https://github.com/NestorTejero/ES2016B/issues/119) Design of damage, scaling, animations in unity (integration) "Manifestant" @jdomenmi7 6h
-* [#120](https://github.com/NestorTejero/ES2016B/issues/120) Design of damage, scaling, animations in unity (integration) "Freshman" @jdomenmi7 6h
-* [#121](https://github.com/NestorTejero/ES2016B/issues/121) Design of damage, scaling, animations in unity (integration) "Professor" @vfernaco 6h
-* [#122](https://github.com/NestorTejero/ES2016B/issues/122) Design of damage, scaling, animations in unity (integration) "Angry Student" @stefanlonn 6h
-* [#123](https://github.com/NestorTejero/ES2016B/issues/123) Design of damage, scaling, animations in unity (integration) "Exchange Student" @jesusleon1995 6h
-* [#30](https://github.com/NestorTejero/ES2016B/issues/30) Design of  test for professor (weapon) @vfernaco 2h
-* [#26](https://github.com/NestorTejero/ES2016B/issues/26) Design of pancarta (weapon) @pauortega 2h
+* [#110](https://github.com/NestorTejero/ES2016B/issues/110) "Janitor": Design of damage, scaling, animations in unity (integration)  @stefanlonn 6h
+* [#119](https://github.com/NestorTejero/ES2016B/issues/119) "Manifestant": Design of damage, scaling, animations in unity (integration)  @jdomenmi7 6h
+* [#120](https://github.com/NestorTejero/ES2016B/issues/120) "Freshman": Design of damage, scaling, animations in unity (integration)  @jdomenmi7 6h
+* [#121](https://github.com/NestorTejero/ES2016B/issues/121) "Professor": Design of damage, scaling, animations in unity (integration)  @vfernaco 6h
+* [#122](https://github.com/NestorTejero/ES2016B/issues/122) "Angry Student": Design of damage, scaling, animations in unity (integration)  @stefanlonn 6h
+* [#123](https://github.com/NestorTejero/ES2016B/issues/123) "Exchange Student": Design of damage, scaling, animations in unity (integration)  @jesusleon1995 6h
+* [#30](https://github.com/NestorTejero/ES2016B/issues/30) "Examen failed": Design of  test for professor (weapon) @vfernaco 2h
+* [#26](https://github.com/NestorTejero/ES2016B/issues/26) "Pancarta": Design of pancarta (weapon) @pauortega 2h
 * Design of stuff on map
 
 **Story #3 As a player I want a tower to defense.**
