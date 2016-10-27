@@ -1,6 +1,6 @@
 ## A guide to reduce the number of faces in blender
 
-**This will reduce the quality of the model**
+**This will reduce the quality of the model, and you may have to modify it later to fit the clothes**
 
 
 1. Open your model in blender
