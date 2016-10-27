@@ -1,8 +1,11 @@
 ## A guide to reduce the number of faces in blender
+
 **This will reduce the quality of the model**
+
+
 1. Open your model in blender
 2. Go to object mode and select the model
-     
+         
     ![Object Mode](http://oi64.tinypic.com/imp81y.jpg)
     
 3. Go to the properties panel and select the modifiers option:
