@@ -24,20 +24,20 @@ Scrum master: Fernandez Coderch Victor
 Scrum master: Joan Benito
 
 **Story #7. As a player I want several levels of difficulty**
-* Create a different types of IA @Niko227 @JoanBenito -> 6h
-* Create logic of unit spawn @Niko227 -> 2h
-* Define between waves logic @JoanBenito -> 4h
+* [#115](https://github.com/NestorTejero/ES2016B/issues/115) Create a different types of IA @Niko227 @JoanBenito -> 6h
+* [#133](https://github.com/NestorTejero/ES2016B/issues/133) Create logic of unit spawn @Niko227 -> 2h
+* [#114](https://github.com/NestorTejero/ES2016B/issues/114) Define between waves logic @JoanBenito -> 4h
 
 **Story #6. As a Game Designer I want several maps of different difficulty**
 * [#118](https://github.com/NestorTejero/ES2016B/issues/118) Create a map version 2 @iubeda -> 8h
 
 **Story #3. As a player I want a tower to defense**
-* Refactor of receive damage / attack logic @kkaren -> 8h
+* [#116](https://github.com/NestorTejero/ES2016B/issues/116) Refactor of receive damage / attack logic @kkaren -> 8h
 
 
 
 **Other**
-* Update class diagram @sashadgt @Solero93  -> 6h
+*  [#104](https://github.com/NestorTejero/ES2016B/issues/104)Update class diagram @sashadgt @Solero93  -> 6h
 
 
 
