@@ -34,6 +34,8 @@ Scrum master: Joan Benito
 **Story #3. As a player I want a tower to defense**
 * [#116](https://github.com/NestorTejero/ES2016B/issues/116) Refactor of receive damage / attack logic @kkaren -> 8h
 
+#8 As a Game Designer I want several units/towers of different skills
+*  [#42](https://github.com/NestorTejero/ES2016B/issues/42) Define how building and units are upgraded @Solero93 -> ?h
 
 
 **Other**
