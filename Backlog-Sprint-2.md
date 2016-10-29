@@ -23,11 +23,19 @@ Scrum master: Fernandez Coderch Victor
 # TEAM B
 Scrum master: Joan Benito
 
-
-* Create a different types of IA and unit spawn @Niko227 @JoanBenito -> 8h
-* Create a map version 2 @iubeda -> 8h
+#7 As a player I want several levels of difficulty
+* Create a different types of IA @Niko227 @JoanBenito -> 6h
+* Create logic of unit spawn @Niko227 -> 2h
 * Define between waves logic @JoanBenito -> 4h
+
+#6 As a Game Designer I want several maps of different difficulty
+* Create a map version 2 @iubeda -> 8h
+
+
+#3 As a player I want a tower to defense
 * Refactor of receive damage / attack logic @kkaren -> 8h
+
+
 * Update class diagram @sashadgt @Solero93  -> 6h
 
 
