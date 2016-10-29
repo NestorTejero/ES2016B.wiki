@@ -29,7 +29,7 @@ Scrum master: Joan Benito
 * Define between waves logic @JoanBenito -> 4h
 
 **Story #6. As a Game Designer I want several maps of different difficulty**
-* Create a map version 2 @iubeda -> 8h
+* #118 Create a map version 2 @iubeda -> 8h
 
 **Story #3. As a player I want a tower to defense**
 * Refactor of receive damage / attack logic @kkaren -> 8h
