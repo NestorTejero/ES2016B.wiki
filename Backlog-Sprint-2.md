@@ -35,6 +35,8 @@ Scrum master: Joan Benito
 * Refactor of receive damage / attack logic @kkaren -> 8h
 
 
+
+
 * Update class diagram @sashadgt @Solero93  -> 6h
 
 
