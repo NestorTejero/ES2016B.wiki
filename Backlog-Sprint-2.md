@@ -36,7 +36,7 @@ Scrum master: Joan Benito
 
 
 
-
+**Other**
 * Update class diagram @sashadgt @Solero93  -> 6h
 
 
