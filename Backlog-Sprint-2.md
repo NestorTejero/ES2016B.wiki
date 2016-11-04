@@ -10,7 +10,7 @@ Scrum master: Fernandez Coderch Victor
 * [#123](https://github.com/NestorTejero/ES2016B/issues/123) "Exchange Student": Design of damage, scaling, animations in unity (integration)  @jesusleon1995 6h
 * [#30](https://github.com/NestorTejero/ES2016B/issues/30) "Examen failed": Design of  test for professor (weapon) @vfernaco 2h
 * [#26](https://github.com/NestorTejero/ES2016B/issues/26) "Pancarta": Design of pancarta (weapon) @pauortega 2h
-* Design of stuff on map
+* [#142](https://github.com/NestorTejero/ES2016B/issues/142) Design of stuff on map
 
 **Story #3 As a player I want a tower to defense.**
 * [#113](https://github.com/NestorTejero/ES2016B/issues/113) Design of damage mid life for ub @pauortega 5h
