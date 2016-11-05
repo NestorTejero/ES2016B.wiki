@@ -30,6 +30,42 @@ Ranged (Close, Medium and Far Ranges)
 ### Map
 Barcelona nowadays.
 
+## 3d Models Project Roadmap
+
+* Lampost (Farola)
+* Rock(Piedra) Proyectil
+* Water Source (Una fuente de agua)	
+### Towers With 3 levels
+* Level 1 tower
+* Level 2 tower
+* Level 3 tower (El modelo de la torre que ya esta hecha sera esta, hacer los otros con menos pisos o mas pequenias)
+
+	
+### UB Main Building
+### Level 1
+* Standart model DONE (El modelo de la ub de ahora sera este)
+* Medium destroyed model
+* Almost destroyed model
+### Level 2
+* Standart model
+* Medium destroyed model
+* Almost destroyed model
+### Level 3
+* Standart model
+* Medium destroyed model
+* Almost destroyed model
+			
+### UPC BUILDING
+* Standart model
+
+### 4 Random Buildings to put in map (Like the ones found in barcelona)
+*  BUILDING1
+*  BUILDING2
+*  BUILDING3
+*  BUILDING4
+
+***
+
 ### How to play
 - There are two teams.
 - The player can decide what team he wants to play with.
