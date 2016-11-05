@@ -50,11 +50,11 @@ After having finished your task:
 
 10. Go to "Files Changed" and there's a dropdown with the list of files. Did you change all these files? If not, check first if you're merging against dev or master (should be dev). 
 
-11. [NOTE] If you're merging against dev and you see files that you didn't really change, don't worry. Grab terminal and type "git reset dev -- pathToFileThatShouldntBePushed". Do this for all the files you didn't think you changed (you can also reset _whole folders to shorten your work_). After the checkout, add-commit-push the changes and the PR should be updated.
+11. [NOTE] If you're merging against dev and you see files that you didn't really change, don't worry. Grab terminal and type "git reset dev -- pathToFileThatShouldntBePushed". Do this for all the files you didn't think you changed (you can also reset _whole folders to shorten your work_ -- generally you'll just use "git reset dev -- *.mat*" from the root folder to uncheck .mat files and their metas). After the checkout, add-commit-push the changes and the PR should be updated.
 
 10. Wait for someone to accept your pull request and fix everything that's commented on your code.
 
-11. [IMPORTANT] After Travis finished its checks, there'll be a button that says "Merge pull request", **click the arrow on its side** and select "Squash and Merge".
+11. [IMPORTANT] After you have received an approval review, there'll be a button that says "Merge pull request", **click the arrow on its side** and select "Squash and Merge".
 
 11. If someone has made changes since you created the pull request on dev branch, you might have to fix the conflicts before it lets you merge. If the conflicts can be fixed easily there'll be a button "Update Branch". Press it.
 
