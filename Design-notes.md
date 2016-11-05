@@ -35,22 +35,24 @@ Barcelona nowadays.
 * Lampost (Farola)
 * Rock(Piedra) Proyectil
 * Water Source (Una fuente de agua)	
-### Towers With 3 levels
+**Towers With 3 levels**
 * Level 1 tower
 * Level 2 tower
 * Level 3 tower (El modelo de la torre que ya esta hecha sera esta, hacer los otros con menos pisos o mas pequenias)
 
 	
 ### UB Main Building
-### Level 1
+**Level 1**
 * Standart model DONE (El modelo de la ub de ahora sera este)
 * Medium destroyed model
 * Almost destroyed model
-### Level 2
+
+**Level 2**
 * Standart model
 * Medium destroyed model
 * Almost destroyed model
-### Level 3
+
+**Level 3**
 * Standart model
 * Medium destroyed model
 * Almost destroyed model
