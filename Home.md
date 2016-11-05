@@ -17,6 +17,7 @@ Let's make the Edifici Històric de la UB be the tower to defense!
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
 * [BLENDER - Guide to reduce the number of faces](https://github.com/NestorTejero/ES2016B/wiki/A-guide-to-reduce-the-number-of-faces-in-a-blender-model)
+* [Posible metodo para integrar las animaciones de Blender a Unity](https://github.com/NestorTejero/ES2016B/wiki/Posible-metodo-para-integrar-las-animaciones-de-Blender-a-Unity)
 
 ### Best practices
 - [Git commit messages](https://wiki.openstack.org/wiki/GitCommitMessages)
