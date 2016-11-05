@@ -16,7 +16,6 @@ Scrum master: Fernandez Coderch Victor
 * [#113](https://github.com/NestorTejero/ES2016B/issues/113) Design of damage mid life for ub @pauortega 5h
 * [#112](https://github.com/NestorTejero/ES2016B/issues/112) Design of damage low life for ub @pauortega 5h
 * [#143](https://github.com/NestorTejero/ES2016B/issues/143) Design of damage big turret @jesusleon1995 5h
-* Design of turrets
 * Restrict number of polygons
 * Mat chaos solve
 
