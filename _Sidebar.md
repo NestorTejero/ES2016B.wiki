@@ -4,7 +4,6 @@
  - [TEAM B: Game Logic, Game Design and Map Design](Project%20Teams#team-b)
  - [TEAM C: User Xperience](Project%20Teams#team-c)
 - [Design notes](Design notes)
-* [[Design notes|3d-Models-Project-Roadmap]](3d Models Project Roadmap)
 - [Product backlog](Product backlog)
  * [Backlog Sprint 1](Backlog Sprint 1)
  * [Backlog Sprint 2](Backlog Sprint 2)
