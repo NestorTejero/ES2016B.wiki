@@ -25,7 +25,7 @@ Scrum master: Joan Benito
 **Story #7. As a player I want several levels of difficulty**
 * [#115](https://github.com/NestorTejero/ES2016B/issues/115) Create a different types of IA @Niko227 @JoanBenito -> 6h
 * [#133](https://github.com/NestorTejero/ES2016B/issues/133) Create logic of unit spawn @Niko227 -> 2h
-* [#114](https://github.com/NestorTejero/ES2016B/issues/114) Define between waves logic @JoanBenito -> 4h
+* [#114](https://github.com/NestorTejero/ES2016B/issues/114) Define waves logic (wave clear, time between waves.. etc) @JoanBenito -> 4h 
 
 **Story #6. As a Game Designer I want several maps of different difficulty**
 * [#118](https://github.com/NestorTejero/ES2016B/issues/118) Create a map version 2 @iubeda -> 8h
