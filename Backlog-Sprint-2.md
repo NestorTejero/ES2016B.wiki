@@ -53,5 +53,4 @@ Scrum master: Fernandez Palomo Iñaki
 * [#101](https://github.com/NestorTejero/ES2016B/issues/101) Create game settings menu and connect with game @JMeyerr -h
 
 **Story #6 As a player I want a help in tooltips.**
-* Create the menus of tooltips
-* Connect the tootips with game and add listeners to show
+* [#100](https://github.com/NestorTejero/ES2016B/issues/100) Create the menus of tooltips and connect the tootips with game and add listeners to show @JMeyerr -h
