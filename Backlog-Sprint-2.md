@@ -54,3 +54,6 @@ Scrum master: Fernandez Palomo Iñaki
 
 **Story #6 As a player I want a help in tooltips.**
 * [#100](https://github.com/NestorTejero/ES2016B/issues/100) Create the menus of tooltips and connect the tootips with game and add listeners to show @JMeyerr -h
+
+**Story #7 As a player I want a new design for main menu.**
+* [#99](https://github.com/NestorTejero/ES2016B/issues/99) Design main menu @majosa 4h
