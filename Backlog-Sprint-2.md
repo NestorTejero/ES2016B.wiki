@@ -50,10 +50,10 @@ Scrum master: Fernandez Palomo Iñaki
 * [#9](https://github.com/NestorTejero/ES2016B/issues/9) Connect the HUD with game @ifernapa10 8h
 
 **Story #5 As a player I want a desactivate and activate the sound of game.**
-* [#101](https://github.com/NestorTejero/ES2016B/issues/101) Create game settings menu and connect with game @JMeyerr -h
+* [#101](https://github.com/NestorTejero/ES2016B/issues/101) Create game settings menu and connect with game @JMeyerr 2.5h
 
 **Story #6 As a player I want a help in tooltips.**
-* [#100](https://github.com/NestorTejero/ES2016B/issues/100) Create the menus of tooltips and connect the tootips with game and add listeners to show @JMeyerr -h
+* [#100](https://github.com/NestorTejero/ES2016B/issues/100) Create the menus of tooltips and connect the tootips with game and add listeners to show @JMeyerr 5.5h
 
 **Story #7 As a player I want a new design for main menu.**
 * [#99](https://github.com/NestorTejero/ES2016B/issues/99) Design main menu @majosa 4h
