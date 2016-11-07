@@ -46,12 +46,11 @@ Scrum master: Joan Benito
 Scrum master: Fernandez Palomo Iñaki
 
 **Story #4 As a player I want a HUD display to see my team status.**
-* Redesign menu
-* [#9](https://github.com/NestorTejero/ES2016B/issues/9) Connect the HUD with game
+* [#8](https://github.com/NestorTejero/ES2016B/issues/8) Redesign menu @majosa 4h
+* [#9](https://github.com/NestorTejero/ES2016B/issues/9) Connect the HUD with game @ifernapa10 8h
 
 **Story #5 As a player I want a desactivate and activate the sound of game.**
-* Create configuration menu
-* Connect the configuration menu with game
+* [#101](https://github.com/NestorTejero/ES2016B/issues/101) Create game settings menu and connect with game @JMeyerr -h
 
 **Story #6 As a player I want a help in tooltips.**
 * Create the menus of tooltips
