@@ -47,4 +47,4 @@ Scrum master: Fernandez Palomo Iñaki
 
 **Story #4 As a player I want a HUD display to see my team status. TEAM C**
 * Redesign menu
-* ...
+* Connect the HUD with game
