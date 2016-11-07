@@ -47,7 +47,7 @@ Scrum master: Fernandez Palomo Iñaki
 
 **Story #4 As a player I want a HUD display to see my team status.**
 * Redesign menu
-* #9 Connect the HUD with game
+* [#9](https://github.com/NestorTejero/ES2016B/issues/9) Connect the HUD with game
 
 **Story #5 As a player I want a desactivate and activate the sound of game.**
 * Create configuration menu
