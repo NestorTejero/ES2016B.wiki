@@ -57,3 +57,16 @@ Scrum master: Fernandez Palomo Iñaki
 
 **Story #7 As a player I want a new design for main menu.**
 * [#99](https://github.com/NestorTejero/ES2016B/issues/99) Design main menu @majosa 4h
+
+**Story #8 As a player I want a add more towers to the map.**
+* [#107](https://github.com/NestorTejero/ES2016B/issues/107) Divide the board to add towers @quimix93 6h
+* [#106](https://github.com/NestorTejero/ES2016B/issues/106) Add towers to the map @ire925 6h
+
+**Story #9 As a player I want a advanced camera.**
+* [#103](https://github.com/NestorTejero/ES2016B/issues/103) Create advanced camera @quimix93 3h
+
+**Story #10 As a player I want a loading screen with short history.**
+* [#102](https://github.com/NestorTejero/ES2016B/issues/102) Create loading screen, and show small history @ire925 3h
+
+**Story #11 As a player I want a sounds in game.**
+* [#98](https://github.com/NestorTejero/ES2016B/issues/98) Create sounds (bullet, buttons, music) @vcampoma7 6h
