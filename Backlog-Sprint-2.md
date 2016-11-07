@@ -49,7 +49,10 @@ Scrum master: Fernandez Palomo Iñaki
 * Redesign menu
 * Connect the HUD with game
 
-**Story #5 As a player I want a desactivate and activate the sound of game
+**Story #5 As a player I want a desactivate and activate the sound of game.**
 * Create configuration menu
 * Connect the configuration menu with game
 
+**Story #6 As a player I want a help in tooltips.**
+* Create the menus of tooltips
+* Connect the tootips with game and add listeners to show
