@@ -74,5 +74,5 @@
 | Fernandez Palomo Iñaki|ifernapa10|programmer||
 | Morales Osorio Irene|ire925|programmer|ire925|
 | Gifre Rosales Joaquim|quimix93|programmer|jgifrero7|
-|Torres Salido Jordi|majosa|designer||
+|Torres Salido Jordi|majosa|designer|majosa|
 | Perarnau Meyer Josep|jmeyerr|programmer|meyer|
