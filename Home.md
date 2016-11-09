@@ -8,6 +8,7 @@ Let's make the Edifici Històric de la UB be the tower to defense!
 * [Product backlog](Product backlog)
  * [Backlog Sprint 1](Backlog Sprint 1)
  * [Backlog Sprint 2](Backlog Sprint 2)
+ * [Backlog Sprint 3](Backlog Sprint 3)
 * [Design notes](Design notes)
 
 ### Student notes
