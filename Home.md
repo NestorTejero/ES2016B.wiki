@@ -26,6 +26,7 @@ Let's make the Edifici Històric de la UB be the tower to defense!
 * [C# best practices](C%23-best-practices)
 * [Design decisions](design decisions)
 * Game Structure
+* [How to write the perfect pull request](https://github.com/blog/1943-how-to-write-the-perfect-pull-request)
 
 ### Resources
 * [Tower defense](https://en.wikipedia.org/wiki/Tower_defense)
