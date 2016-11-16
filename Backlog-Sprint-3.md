@@ -12,7 +12,7 @@ Story #3 As a player I want a tower to defense.
 * [#196](https://github.com/NestorTejero/ES2016B/issues/196) UB Level 2 6h
 * [#200](https://github.com/NestorTejero/ES2016B/issues/200) UB Level 2 6h
 
-#191 Scale all models correctly 2h
+    #191 Scale all models correctly 2h
     #192 Water Source 6h
     #193 Search how to import animations and show them in Unity 7h
     #194 Import animations and show them in Unity 7h
