@@ -8,17 +8,9 @@ Story #3 As a player I want a tower to defense.
 
 * [#193](https://github.com/NestorTejero/ES2016B/issues/193) Search how to import animations and show them in Unity 7h
 * [#194](https://github.com/NestorTejero/ES2016B/issues/194) Import animations and show them in Unity 7h
-* [#195](https://github.com/NestorTejero/ES2016B/issues/195) Textures for different tower levels 6h
+* [#195](https://github.com/NestorTejero/ES2016B/issues/195) Textures for different tower levels (continuation of #143) 6h
 * [#196](https://github.com/NestorTejero/ES2016B/issues/196) UB Level 2 6h
 * [#200](https://github.com/NestorTejero/ES2016B/issues/200) UB Level 2 6h
-
-    #191 Scale all models correctly 2h
-    #192 Water Source 6h
-    #193 Search how to import animations and show them in Unity 7h
-    #194 Import animations and show them in Unity 7h
-    #195 Textures for different tower levels (continuation of #143) 6h
-    ub level 2 6h
-    ub level 3 6h
 
 # TEAM B
 Scrum master: Soler Christian Jose
