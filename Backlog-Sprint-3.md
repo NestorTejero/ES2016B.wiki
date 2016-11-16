@@ -16,7 +16,7 @@ Story #3 As a player I want a tower to defense.
     #192 Water Source 6h
     #193 Search how to import animations and show them in Unity 7h
     #194 Import animations and show them in Unity 7h
-    #195 Textures for different tower levels 6h
+    #195 Textures for different tower levels (continuation of #143) 6h
     ub level 2 6h
     ub level 3 6h
 
