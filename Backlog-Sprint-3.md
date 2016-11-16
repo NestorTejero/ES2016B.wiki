@@ -27,22 +27,22 @@ Scrum master: Soler Christian Jose
 Scrum master: Morales Osorio Irene
 
 Story #4 As a player I want a HUD display to see my team status.
-#185 Design HUD @majosa 6h
-#181 Update Data in HUD when selecting objects @ifernapa10 4h
-#182 Functionality LifeBar @ifernapa10 4h
+* #185 Design HUD @majosa 6h
+* #181 Update Data in HUD when selecting objects @ifernapa10 4h
+* #182 Functionality LifeBar @ifernapa10 4h
 
 Story #5 As a player I want a desactivate and activate the sound of game.
-#188 Create Options of MainMenu @ire925 6h
-#190 Add icons of sound to PauseMenu @JMeyerr 3h
+* #188 Create Options of MainMenu @ire925 6h
+* #190 Add icons of sound to PauseMenu @JMeyerr 3h
 
 Story #7 As a player I want a new design for main menu.
-#184 Add the same design to all MenuScenes @majosa 2h
+* #184 Add the same design to all MenuScenes @majosa 2h
 
 Story #8 As a player I want a add more towers to the map.
-#186 Redo Grid @quimix93 8h
+* #186 Redo Grid @quimix93 8h
 
 Story #10 As a player I want a loading screen with short history.
-#187 Create skip button in LoadingScreen @ire925 2h
+* #187 Create skip button in LoadingScreen @ire925 2h
 
 Story #11 As a player I want a sounds in game.
-#183 Sound Integration @vcampoma7 8h
+* #183 Sound Integration @vcampoma7 8h
