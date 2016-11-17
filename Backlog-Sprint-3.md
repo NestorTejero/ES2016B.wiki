@@ -13,6 +13,9 @@ Scrum master: Juan San Martín Jesus
 * [#196](https://github.com/NestorTejero/ES2016B/issues/196) UB Level 2 6h
 * [#200](https://github.com/NestorTejero/ES2016B/issues/200) UB Level 2 6h
 
+**Other**
+* [#216](https://github.com/NestorTejero/ES2016B/issues/216) Rename Textures of characters models
+
 # TEAM B
 Scrum master: Soler Christian Jose
 
