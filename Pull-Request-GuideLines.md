@@ -4,7 +4,7 @@
 
 * When creating a PR make a link to the issue by typing #issue_number in the PR description, so that everyone will know what the task was about before reviewing.
 
-* When creating a PR, put the label of your corresponding so that everyone knows who the feature belongs to
+* When creating a PR, put the label of your corresponding group so that everyone knows who the feature belongs to
 
 * While there are open reviews, no one should accept the PR.
 
