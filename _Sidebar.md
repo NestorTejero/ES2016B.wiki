@@ -1,4 +1,5 @@
 - [Home](home)
+- [Track of sessions](Sessions)
 - [Teams](Project%20Teams)
  - [TEAM A: Models: building and characters](Project%20Teams#team-a)
  - [TEAM B: Game Logic, Game Design and Map Design](Project%20Teams#team-b)
