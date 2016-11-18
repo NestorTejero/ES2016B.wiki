@@ -10,3 +10,4 @@
 7. In the new tab, select the animator controller of this model.
 ![Select Animaton Controller](http://oi66.tinypic.com/wklhsi.jpg)
 8. Check in the scene if the character is animated (It should be!).
+9. Save the project.
