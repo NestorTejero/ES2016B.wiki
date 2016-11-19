@@ -20,9 +20,9 @@ Scrum master: Juan San Martín Jesus
 Scrum master: Soler Christian Jose
 
 
-Story #6. As a Game Designer I want several maps of different difficulty
-#198 Redesign current map. @iubeda -> 6h
-#231 Simple buildings for the map redesign. @iubeda -> 3h
+**Story #6. As a Game Designer I want several maps of different difficulty**
+* [#198](https://github.com/NestorTejero/ES2016B/issues/198) Redesign current map. @iubeda -> 6h
+* [#231](https://github.com/NestorTejero/ES2016B/issues/231) Simple buildings for the map redesign. @iubeda -> 3h
 
 # TEAM C
 Scrum master: Morales Osorio Irene
