@@ -35,10 +35,12 @@ Scrum master: Soler Christian Jose
 **INTERNAL**
 * [#202](https://github.com/NestorTejero/ES2016B/issues/202) Create Class Diagram -> @Solero93
 * [#220](https://github.com/NestorTejero/ES2016B/issues/220) Travis Integration -> @Solero93
+* [#237](https://github.com/NestorTejero/ES2016B/issues/237) Create Prefabs of Units -> @sashadgt
 
 **BUGS**
 * [#203](https://github.com/NestorTejero/ES2016B/issues/203) Spawn AI doesn't work on Building Project after restart -> @niko227
 * [#208](https://github.com/NestorTejero/ES2016B/issues/208) Fix attack -> @kkaren
+* [#219](https://github.com/NestorTejero/ES2016B/issues/219) Unit Attack Sound -> @sashadgt
 
 # TEAM C
 Scrum master: Morales Osorio Irene
