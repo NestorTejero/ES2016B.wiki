@@ -17,7 +17,7 @@ Scrum master: Juan San Martín Jesus
 * [#216](https://github.com/NestorTejero/ES2016B/issues/216) Rename Textures of characters models
 
 # TEAM B
-Scrum master: Soler Christian Jose
+Scrum master: Soler Christian José
 
 **Story #3. As a player I want a tower to defense.**
 * [#47](https://github.com/NestorTejero/ES2016B/issues/47) Projectile Physics -> @kkaren
