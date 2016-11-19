@@ -39,6 +39,8 @@ Scrum master: Joan Benito
 
 **Other**
 *  [#104](https://github.com/NestorTejero/ES2016B/issues/104)Update class diagram @sashadgt @Solero93  -> 6h
+*  [#175] (https://github.com/NestorTejero/ES2016B/issues/175) General game design @sashadgt ->4h
+*  [#176] (https://github.com/NestorTejero/ES2016B/issues/176) Integration tasks @sashadgt -> 4h
 
 
 
