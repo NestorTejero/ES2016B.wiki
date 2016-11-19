@@ -19,10 +19,10 @@ Scrum master: Juan San Martín Jesus
 # TEAM B
 Scrum master: Soler Christian Jose
 
-**Story #3. As a player I want a tower to defense. 
+**Story #3. As a player I want a tower to defense.**
 * [#47](https://github.com/NestorTejero/ES2016B/issues/47) Projectile Physics -> @kkaren
 
-**Story #4. As a player I want a HUD display to see my team status and a menu to chose options.
+**Story #4. As a player I want a HUD display to see my team status and a menu to chose options.**
 * [#201](https://github.com/NestorTejero/ES2016B/issues/201) HUD Information Getters -> @niko227
 
 **Story #6. As a Game Designer I want several maps of different difficulty**
@@ -32,11 +32,11 @@ Scrum master: Soler Christian Jose
 **Story #7. As a player I want several levels of difficulty**
 * [#233](https://github.com/NestorTejero/ES2016B/issues/233) Define medium and hard AI -> @JoanBenito
 
-**INTERNAL
+**INTERNAL**
 * [#202](https://github.com/NestorTejero/ES2016B/issues/202) Create Class Diagram -> @Solero93
 * [#220](https://github.com/NestorTejero/ES2016B/issues/220) Travis Integration -> @Solero93
 
-**BUGS:
+**BUGS**
 * [#203](https://github.com/NestorTejero/ES2016B/issues/203) Spawn AI doesn't work on Building Project after restart -> @niko227
 * [#208](https://github.com/NestorTejero/ES2016B/issues/208) Fix attack -> @kkaren
 
