@@ -53,6 +53,8 @@ Story #4 As a player I want a HUD display to see my team status.
 Story #5 As a player I want a desactivate and activate the sound of game.
 * #188 Create Options of MainMenu @ire925 6h
 * #190 Add icons of sound to PauseMenu @JMeyerr 3h
+* #221 Audio icons can enable/disable audio @JMeyerr 3h
+* #234 Options Persistence @JMeyerr 2h
 
 Story #7 As a player I want a new design for main menu.
 * #184 Add the same design to all MenuScenes @majosa 2h
