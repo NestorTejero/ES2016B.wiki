@@ -2,8 +2,8 @@
 Scrum master: Juan San Martín Jesus
 
 **Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
-* [#191](https://github.com/NestorTejero/ES2016B/issues/191) Scale all models correctly 2h
-* [#192](https://github.com/NestorTejero/ES2016B/issues/192) Water Source 6h
+* [#191](https://github.com/NestorTejero/ES2016B/issues/191) Scale all models correctly 2h @vfernaco
+* [#192](https://github.com/NestorTejero/ES2016B/issues/192) Water Source 6h @vfernaco
 
 **Story #3 As a player I want a tower to defense.**
 
