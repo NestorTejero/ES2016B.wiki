@@ -4,17 +4,19 @@ Scrum master: Juan San Martín Jesus
 **Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016.**
 * [#191](https://github.com/NestorTejero/ES2016B/issues/191) Scale all models correctly 2h @vfernaco
 * [#192](https://github.com/NestorTejero/ES2016B/issues/192) Water Source 6h @vfernaco
+* [#241](https://github.com/NestorTejero/ES2016B/issues/241) Building 4h @jdomenmi7
 
 **Story #3 As a player I want a tower to defense.**
 
-* [#193](https://github.com/NestorTejero/ES2016B/issues/193) Search how to import animations and show them in Unity 7h @jdomenmi7
+* [#193](https://github.com/NestorTejero/ES2016B/issues/193) Search how to import animations and show them in Unity 5h @jdomenmi7
 * ~~[#194](https://github.com/NestorTejero/ES2016B/issues/194) Import animations and show them in Unity 7h @jesusleon1995~~
 * [#195](https://github.com/NestorTejero/ES2016B/issues/195) Textures for different tower levels (continuation of #143) 6h @jesusleon1995
 * [#196](https://github.com/NestorTejero/ES2016B/issues/196) UB Level 2 6h @stefanlonn
-* [#200](https://github.com/NestorTejero/ES2016B/issues/200) UB Level 3 6h @pauortega
+* [#200](https://github.com/NestorTejero/ES2016B/issues/200) UB Level 3 8h @pauortega
 
 **Other**
-* [#216](https://github.com/NestorTejero/ES2016B/issues/216) Rename Textures of characters models
+* [#256](https://github.com/NestorTejero/ES2016B/issues/256) Investigate how to unify several textures into one 3h @ stefanlonn
+* [#216](https://github.com/NestorTejero/ES2016B/issues/216) Combine all textures from characters into one 3h @jesusleon1995
 
 # TEAM B
 Scrum master: Soler Christian José
