@@ -18,7 +18,7 @@ Let's make the Edifici Històric de la UB be the tower to defense!
 ### Guides
 * [Git - guia ràpida (consola/Bash)](git - guia ràpida)
 * [BLENDER - Guide to reduce the number of faces](https://github.com/NestorTejero/ES2016B/wiki/A-guide-to-reduce-the-number-of-faces-in-a-blender-model)
-* [Posible metodo para integrar las animaciones de Blender a Unity](https://github.com/NestorTejero/ES2016B/wiki/Posible-metodo-para-integrar-las-animaciones-de-Blender-a-Unity)
+* [Como juntar las texturas de un modelo en una sola usando TextureAtlas](https://github.com/NestorTejero/ES2016B/wiki/Guia-TexturaAtlas)
 * [Guide to add animations to a unit in Unity (prefabs) ](https://github.com/NestorTejero/ES2016B/wiki/Guide-to-add-animations-to-a-model-(Prefab))
 
 ### Best practices
