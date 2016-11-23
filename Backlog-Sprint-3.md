@@ -56,7 +56,6 @@ Story #5 As a player I want a desactivate and activate the sound of game.
 * #188 Create Options of MainMenu @ire925 6h
 * [#190](https://github.com/NestorTejero/ES2016B/issues/190) Add icons of sound to PauseMenu @JMeyerr 3h
 * [#221](https://github.com/NestorTejero/ES2016B/issues/221) Audio icons can enable/disable audio @JMeyerr 3h
-* [#234](https://github.com/NestorTejero/ES2016B/issues/234) Options Persistence @JMeyerr 2h
 
 Story #7 As a player I want a new design for main menu.
 * #184 Add the same design to all MenuScenes @majosa 2h
@@ -69,3 +68,6 @@ Story #10 As a player I want a loading screen with short history.
 
 Story #11 As a player I want a sounds in game.
 * #183 Sound Integration @vcampoma7 8h
+
+**GENERAL/INTERNAL**
+* [#234](https://github.com/NestorTejero/ES2016B/issues/234) Options Persistence @JMeyerr 2h
