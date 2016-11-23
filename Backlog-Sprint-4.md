@@ -4,6 +4,10 @@ Scrum master: Lönn Stefan Rolf
 # TEAM B
 Scrum master: Danylenko Oleksandr
 
+Internal
+- Modify Class Diagram @Solero93
+- Refactor code to be able to upgrade from HUD @Solero93
+
 ISSUES:
 - RANG DE LES TORRES
 - TIPUS D'UNITATS -> DIFERENTS CARACTERÍSTIQUES PER UNITAT (MÉS DANY, ETC)
