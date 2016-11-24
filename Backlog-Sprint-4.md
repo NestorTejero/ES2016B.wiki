@@ -17,19 +17,40 @@ Scrum master: Lönn Stefan Rolf
 # TEAM B
 Scrum master: Danylenko Oleksandr
 
-Internal
+### Internal
 - Modify Class Diagram @Solero93
 - Refactor code to be able to upgrade from HUD @Solero93
 
-ISSUES:
-- RANG DE LES TORRES
-- TIPUS D'UNITATS -> DIFERENTS CARACTERÍSTIQUES PER UNITAT (MÉS DANY, ETC)
-- FÍSICA PROJECTILS
-- VEURE UNITAT FERIDA (CANVIAR TEXTURES)
-- TORRE AFEGIDA ATACA ON CLIQUES
-- SABER PER ON APAREIXEN UNITATS (PRECALCULAR) -> EPICA
-- RANKING DE PUNTUACIONS (BFFF TOO MUCH?)
-- REESTRUCTURAR DISPOSICIÓ EDIFICIS
+### As a user I want to have real-life physics on projectiles
+* Improve projectile physics
+
+### As a designer y want to have building placed like in Barcelona
+* Advanced Map design
+
+### As a user I want to Have power to see where units will appear in the next wave
+* Create power to see when will new units appear
+
+### As a user I want to have ranking at the end of the game
+* Create ranking system
+
+### As a user I want tower to attack where I click
+* Make tower attack at mouse position
+
+### As a user I want to see when Units and UB are damaged
+* Make UB and Units show damage
+
+### As a user I want the towers to have different ranges
+* Make towers have different ranges at each level
+
+### As a user I want to see units animated when there walking shooting and dying
+* Create script for animations
+
+### As a user I want to have game balanced
+* Make stats for units
+* Make stats for towers
+* Make stats for UB
+* Balance AI and shop creating units
+
 
 # TEAM C
 Scrum master: Gifre Rosales Joaquim
