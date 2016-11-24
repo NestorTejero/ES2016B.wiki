@@ -1,6 +1,19 @@
 # TEAM A
 Scrum master: Lönn Stefan Rolf
 
+### Internal
+* [#275](https://github.com/NestorTejero/ES2016B/issues/275) Rename animations - 4h - @jesusleon1995
+* [#278](https://github.com/NestorTejero/ES2016B/issues/278) Lower polygon count of the models - 4h - @vfernaco
+* [#281](https://github.com/NestorTejero/ES2016B/issues/281) Research and create visual effects in Unity - 8h - @stefanlonn
+* [#279](https://github.com/NestorTejero/ES2016B/issues/279) Loser screen with improved UPC and the enemies - 4h - @vfernaco
+
+### Story #8 As a Game Designer I want several units/towers of different skills:
+* [#276](https://github.com/NestorTejero/ES2016B/issues/276) Create low life tower texture and improve current mid life tower - 4h - @jesusleon1995
+
+### Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016
+* [#280](https://github.com/NestorTejero/ES2016B/issues/280) Crumble animation for UB building - 8h - @pauortega
+* [#277](https://github.com/NestorTejero/ES2016B/issues/277) 2 Iconic buildings from Barcelona - 8h - @jdomenmi7
+
 # TEAM B
 Scrum master: Danylenko Oleksandr
 
