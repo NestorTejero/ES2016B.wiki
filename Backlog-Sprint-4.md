@@ -22,34 +22,32 @@ Scrum master: Danylenko Oleksandr
 - Refactor code to be able to upgrade from HUD @Solero93
 
 ### As a user I want to have real-life physics on projectiles
-* Improve projectile physics
+* [#284](https://github.com/NestorTejero/ES2016B/issues/284) Improve projectile physics
 
 ### As a designer y want to have building placed like in Barcelona
-* Advanced Map design
+* [#285](https://github.com/NestorTejero/ES2016B/issues/285) Advanced Map design
 
 ### As a user I want to Have power to see where units will appear in the next wave
-* Create power to see when will new units appear
+* [#286](https://github.com/NestorTejero/ES2016B/issues/286) Create power to see when will new units appear
 
 ### As a user I want to have ranking at the end of the game
-* Create ranking system
+* [#287](https://github.com/NestorTejero/ES2016B/issues/287) Create ranking system
 
 ### As a user I want tower to attack where I click
-* Make tower attack at mouse position
+* [#288](https://github.com/NestorTejero/ES2016B/issues/288) Make tower attack at mouse position
 
 ### As a user I want to see when Units and UB are damaged
-* Make UB and Units show damage
+* [#289](https://github.com/NestorTejero/ES2016B/issues/289) Make UB and Units show damage
 
 ### As a user I want the towers to have different ranges
-* Make towers have different ranges at each level
+* [#290](https://github.com/NestorTejero/ES2016B/issues/290) Make towers have different ranges at each level
 
 ### As a user I want to see units animated when there walking shooting and dying
-* Create script for animations
+* [#291](https://github.com/NestorTejero/ES2016B/issues/291) Create script for animations
 
 ### As a user I want to have game balanced
-* Make stats for units
-* Make stats for towers
-* Make stats for UB
-* Balance AI and shop creating units
+* [#292](https://github.com/NestorTejero/ES2016B/issues/292) Make stats for Units, Towers, UB 
+* [#293](https://github.com/NestorTejero/ES2016B/issues/293) Balance AI and shop creating units
 
 
 # TEAM C
