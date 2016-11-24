@@ -20,3 +20,5 @@ ISSUES:
 
 # TEAM C
 Scrum master: Gifre Rosales Joaquim
+
+*[#274](https://github.com/NestorTejero/ES2016B/issues/274) As a designer I want a more intuitive HUD.
