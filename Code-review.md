@@ -28,5 +28,5 @@
 
 **Pair programming**
 
-> No excuse. Practice pair programming. Its the best code review possible. Any other mechanism results in blame game. Pair programming induces team spirit and collective ownership. Additionally, you debate you ideas with your pair, fail fast, take corrective action and it is only the pair coded and reviewed code that gets committed into Configuration Management System (CMS). Happy pair programming!
+> No excuse. Practice pair programming. It's the best code review possible. Any other mechanism results in blame game. Pair programming induces team spirit and collective ownership. Additionally, you debate you ideas with your pair, fail fast, take corrective action and it is only the pair coded and reviewed code that gets committed into Configuration Management System (CMS). Happy pair programming!
 
