@@ -16,7 +16,7 @@ Scrum master: Lönn Stefan Rolf
 * [#277](https://github.com/NestorTejero/ES2016B/issues/277) 2 Iconic buildings from Barcelona - 8h - @jdomenmi7
 
 # TEAM B
-Scrum master: Danylenko Oleksandr
+Scrum master: Danylenko Oleksandr + Samso Muñoz Karen
 
 ### Internal
 - Modify Class Diagram @Solero93
@@ -52,7 +52,7 @@ Scrum master: Danylenko Oleksandr
 
 
 # TEAM C
-Scrum master: Gifre Rosales Joaquim
+Scrum master: Gifre Rosales Joaquim + Torres Salido Jordi
 
 - [#274](https://github.com/NestorTejero/ES2016B/issues/274) As a designer I want a more intuitive HUD.
 - [#273](https://github.com/NestorTejero/ES2016B/issues/273) As a user I want different sounds that can be useful as gameplay feedback.
