@@ -5,7 +5,7 @@ Scrum master: Lönn Stefan Rolf
 * [#275](https://github.com/NestorTejero/ES2016B/issues/275) Rename animations - 4h - @jesusleon1995
 * [#278](https://github.com/NestorTejero/ES2016B/issues/278) Lower polygon count of the models - 4h - @stefanlonn
 * [#281](https://github.com/NestorTejero/ES2016B/issues/281) Research and create visual effects in Unity - 8h - @stefanlonn
-* [#279](https://github.com/NestorTejero/ES2016B/issues/279) Winner video with improved UPC and the enemies - 11h - @vfernaco
+* [#279](https://github.com/NestorTejero/ES2016B/issues/279) Winner video of UB - 11h - @vfernaco
 * [#295](https://github.com/NestorTejero/ES2016B/issues/295) Loser video of UB - 10h - @pauortega
 
 ### Story #8 As a Game Designer I want several units/towers of different skills:
