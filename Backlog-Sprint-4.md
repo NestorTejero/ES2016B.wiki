@@ -3,17 +3,19 @@ Scrum master: Lönn Stefan Rolf
 
 ### Internal
 * [#275](https://github.com/NestorTejero/ES2016B/issues/275) Rename animations - 4h - @jesusleon1995
-* [#278](https://github.com/NestorTejero/ES2016B/issues/278) Lower polygon count of the models - 4h - @vfernaco
+* [#278](https://github.com/NestorTejero/ES2016B/issues/278) Lower polygon count of the models - 4h - @stefanlonn
 * [#281](https://github.com/NestorTejero/ES2016B/issues/281) Research and create visual effects in Unity - 8h - @stefanlonn
-* [#279](https://github.com/NestorTejero/ES2016B/issues/279) Loser screen with improved UPC and the enemies - 4h - @vfernaco
-* [#295](https://github.com/NestorTejero/ES2016B/issues/295) Winner screen of UB - 2h - @pauortega
+* [#279](https://github.com/NestorTejero/ES2016B/issues/279) Winner video with improved UPC and the enemies - 11h - @vfernaco
+* [#295](https://github.com/NestorTejero/ES2016B/issues/295) Loser video of UB - 10h - @pauortega
 
 ### Story #8 As a Game Designer I want several units/towers of different skills:
 * [#276](https://github.com/NestorTejero/ES2016B/issues/276) Create low life tower texture and improve current mid life tower - 4h - @jesusleon1995
+* [#307](https://github.com/NestorTejero/ES2016B/issues/307) Create bullet - 1h - @vfernaco
 
 ### Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016
-* [#280](https://github.com/NestorTejero/ES2016B/issues/280) Crumble animation for UB building - 6h - @pauortega
-* [#277](https://github.com/NestorTejero/ES2016B/issues/277) 2 Iconic buildings from Barcelona - 8h - @jdomenmi7
+* [#280](https://github.com/NestorTejero/ES2016B/issues/280) Crumble animation for UB building - 2h - @pauortega
+* [#277](https://github.com/NestorTejero/ES2016B/issues/277) 2 Iconic buildings from Barcelona - 12h - @jdomenmi7
+* [#306](https://github.com/NestorTejero/ES2016B/issues/306) Create tree model - 4h - @jesusleon1995
 
 # TEAM B
 Scrum master: Danylenko Oleksandr + Samso Muñoz Karen
