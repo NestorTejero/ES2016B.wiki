@@ -57,19 +57,19 @@ Scrum master: Danylenko Oleksandr + Samso Muñoz Karen
 Scrum master: Gifre Rosales Joaquim + Torres Salido Jordi
 
 ### Story #1 As a player I want to place towers in order to beat the enemy units:
-- [#268](https://github.com/NestorTejero/ES2016B/issues/268) As a user I want an improved version of adding towers.
+- [#268](https://github.com/NestorTejero/ES2016B/issues/268) As a user I want an improved version of adding towers. - @quimix93
 
 ### Story #4 As a player I want a HUD display to see my team status and a menu to chose options:
-- [#274](https://github.com/NestorTejero/ES2016B/issues/274) As a designer I want a more intuitive HUD.
-- [#271](https://github.com/NestorTejero/ES2016B/issues/271) As a user I want the HUD to give accurate information of the game and useful buttons.
-- [#270](https://github.com/NestorTejero/ES2016B/issues/270) As a user I want the Options Scene to improve.
+- [#274](https://github.com/NestorTejero/ES2016B/issues/274) As a designer I want a more intuitive HUD. - @majosa
+- [#271](https://github.com/NestorTejero/ES2016B/issues/271) As a user I want the HUD to give accurate information of the game and useful buttons. - @ifernapa10
+- [#270](https://github.com/NestorTejero/ES2016B/issues/270) As a user I want the Options Scene to improve. - @ire925
 
 ### Story #12 As a designer, I want the game to be developed in a 3D Isometric view:
-- [#265](https://github.com/NestorTejero/ES2016B/issues/265) As a user I want to Zoom in/out and change the way the camera moves.
+- [#265](https://github.com/NestorTejero/ES2016B/issues/265) As a user I want to Zoom in/out and change the way the camera moves. - @quimix93
 
 ### Internal
-- [#273](https://github.com/NestorTejero/ES2016B/issues/273) As a user I want different sounds that can be useful as gameplay feedback.
-- [#272](https://github.com/NestorTejero/ES2016B/issues/272) As a user I want visual indicators of which unity is selected.
-- [#269](https://github.com/NestorTejero/ES2016B/issues/269) As a user I want a Minimap that gives info of the game.
+- [#273](https://github.com/NestorTejero/ES2016B/issues/273) As a user I want different sounds that can be useful as gameplay feedback. - @vcampoma7
+- [#272](https://github.com/NestorTejero/ES2016B/issues/272) As a user I want visual indicators of which unity is selected. - @ifernapa10
+- [#269](https://github.com/NestorTejero/ES2016B/issues/269) As a user I want a Minimap that gives info of the game. - @jmeyerr
 - [#267](https://github.com/NestorTejero/ES2016B/issues/267) As a user I want to recieve feedback while playing.
-- [#266](https://github.com/NestorTejero/ES2016B/issues/266) As a user I want to see an endgame screen to know if I won or lost.
+- [#266](https://github.com/NestorTejero/ES2016B/issues/266) As a user I want to see an endgame screen to know if I won or lost. - @ire925
