@@ -15,6 +15,8 @@ Scrum master: Lönn Stefan Rolf
 ### Story #2 As a Graphic designer I want a design for my characters based on the University of Barcelona in 2016
 * [#280](https://github.com/NestorTejero/ES2016B/issues/280) Crumble animation for UB building - 2h - @pauortega
 * [#277](https://github.com/NestorTejero/ES2016B/issues/277) 2 Iconic buildings from Barcelona - 12h - @jdomenmi7
+    * [#315](https://github.com/NestorTejero/ES2016B/issues/315) MACBA - 6h - @jdomenmi7
+    * [#316](https://github.com/NestorTejero/ES2016B/issues/316) Torre Agbar - 6h - @jdomenmi7
 * [#306](https://github.com/NestorTejero/ES2016B/issues/306) Create tree model - 4h - @jesusleon1995
 
 # TEAM B
