@@ -19,6 +19,7 @@ Scrum master: Lönn Stefan Rolf
     * [#316](https://github.com/NestorTejero/ES2016B/issues/316) Torre Agbar - 6h - @jdomenmi7
 * [#306](https://github.com/NestorTejero/ES2016B/issues/306) Create tree model - 4h - @jesusleon1995
 * [#322](https://github.com/NestorTejero/ES2016B/issues/322) Update UPC textures - 1h @vfernaco
+* [#338](https://github.com/NestorTejero/ES2016B/issues/338) Fix poligon count of rock @stefanlonn
 
 # TEAM B
 Scrum master: Danylenko Oleksandr + Samso Muñoz Karen
