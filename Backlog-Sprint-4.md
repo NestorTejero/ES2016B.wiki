@@ -8,6 +8,7 @@ Scrum master: Lönn Stefan Rolf
 * [#279](https://github.com/NestorTejero/ES2016B/issues/279) Winner video of UB - 10h - @vfernaco
 * [#295](https://github.com/NestorTejero/ES2016B/issues/295) Loser video of UB - 10h - @pauortega
 * [#338](https://github.com/NestorTejero/ES2016B/issues/338) Fix poligon count of rock @stefanlonn
+* [#345](https://github.com/NestorTejero/ES2016B/issues/345) New folder organization for UB model - 1h - @pauortega
 
 ### Story #8 As a Game Designer I want several units/towers of different skills:
 * [#276](https://github.com/NestorTejero/ES2016B/issues/276) Create low life tower texture and improve current mid life tower - 4h - @jesusleon1995
