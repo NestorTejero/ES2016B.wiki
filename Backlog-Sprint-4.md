@@ -7,6 +7,7 @@ Scrum master: Lönn Stefan Rolf
 * [#281](https://github.com/NestorTejero/ES2016B/issues/281) Research and create visual effects in Unity - 8h - @stefanlonn
 * [#279](https://github.com/NestorTejero/ES2016B/issues/279) Winner video of UB - 10h - @vfernaco
 * [#295](https://github.com/NestorTejero/ES2016B/issues/295) Loser video of UB - 10h - @pauortega
+* [#338](https://github.com/NestorTejero/ES2016B/issues/338) Fix poligon count of rock @stefanlonn
 
 ### Story #8 As a Game Designer I want several units/towers of different skills:
 * [#276](https://github.com/NestorTejero/ES2016B/issues/276) Create low life tower texture and improve current mid life tower - 4h - @jesusleon1995
@@ -19,7 +20,6 @@ Scrum master: Lönn Stefan Rolf
     * [#316](https://github.com/NestorTejero/ES2016B/issues/316) Torre Agbar - 6h - @jdomenmi7
 * [#306](https://github.com/NestorTejero/ES2016B/issues/306) Create tree model - 4h - @jesusleon1995
 * [#322](https://github.com/NestorTejero/ES2016B/issues/322) Update UPC textures - 1h @vfernaco
-* [#338](https://github.com/NestorTejero/ES2016B/issues/338) Fix poligon count of rock @stefanlonn
 
 # TEAM B
 Scrum master: Danylenko Oleksandr + Samso Muñoz Karen
