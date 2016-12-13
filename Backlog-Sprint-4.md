@@ -29,12 +29,10 @@ Scrum master: Danylenko Oleksandr + Samsó Muñoz Karen
 - Modify Class Diagram - @Solero93
 - Refactor code to be able to upgrade from HUD - @Solero93
 
-### Story #1 As a player I want to place towers in order to beat the enemy units.
-* [#288](https://github.com/NestorTejero/ES2016B/issues/288) Make tower attack at mouse position - @Solero93
-
 ### Story #3 As a player I want a tower to defense.
 * [#284](https://github.com/NestorTejero/ES2016B/issues/284) Improve projectile physics - @kkaren
 * [#286](https://github.com/NestorTejero/ES2016B/issues/286) Create power to see when will new units appear - @JoanBenito
+* [#288](https://github.com/NestorTejero/ES2016B/issues/288) Make tower attack at mouse position - @Solero93
 
 ### Story #6 As a Game Designer I want several maps of different difficulty
 * [#285](https://github.com/NestorTejero/ES2016B/issues/285) Advanced Map design - @iubeda
