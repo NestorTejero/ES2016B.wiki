@@ -26,28 +26,28 @@ Scrum master: Lönn Stefan Rolf
 Scrum master: Danylenko Oleksandr + Samsó Muñoz Karen
 
 ### Internal
-- Modify Class Diagram @Solero93
-- Refactor code to be able to upgrade from HUD @Solero93
+- Modify Class Diagram - @Solero93
+- Refactor code to be able to upgrade from HUD - @Solero93
 
 ### Story #1 As a player I want to place towers in order to beat the enemy units.
-* [#290](https://github.com/NestorTejero/ES2016B/issues/290) Make towers have different ranges at each level
-* [#288](https://github.com/NestorTejero/ES2016B/issues/288) Make tower attack at mouse position
+* [#290](https://github.com/NestorTejero/ES2016B/issues/290) Make towers have different ranges at each level - @sashadgt
+* [#288](https://github.com/NestorTejero/ES2016B/issues/288) Make tower attack at mouse position - @Solero93
 
 ### Story #3 As a player I want a tower to defense.
-* [#284](https://github.com/NestorTejero/ES2016B/issues/284) Improve projectile physics
-* [#286](https://github.com/NestorTejero/ES2016B/issues/286) Create power to see when will new units appear
+* [#284](https://github.com/NestorTejero/ES2016B/issues/284) Improve projectile physics - @kkaren
+* [#286](https://github.com/NestorTejero/ES2016B/issues/286) Create power to see when will new units appear - @JoanBenito
 
 ### Story #6 As a Game Designer I want several maps of different difficulty
-* [#285](https://github.com/NestorTejero/ES2016B/issues/285) Advanced Map design
+* [#285](https://github.com/NestorTejero/ES2016B/issues/285) Advanced Map design - @iubeda
 
 ### Story #7 As a player I want several levels of difficulty
-* [#292](https://github.com/NestorTejero/ES2016B/issues/292) Make stats for Units, Towers, UB 
-* [#293](https://github.com/NestorTejero/ES2016B/issues/293) Balance AI and shop creating units
+* [#292](https://github.com/NestorTejero/ES2016B/issues/292) Make stats for Units, Towers, UB - @niko227
+* [#293](https://github.com/NestorTejero/ES2016B/issues/293) Balance AI and shop creating units - @niko227
 
 
-* [#287](https://github.com/NestorTejero/ES2016B/issues/287) Create ranking system
-* [#289](https://github.com/NestorTejero/ES2016B/issues/289) Make UB and Units show damage
-* [#291](https://github.com/NestorTejero/ES2016B/issues/291) Create script for animations
+* [#287](https://github.com/NestorTejero/ES2016B/issues/287) Create ranking system - @Solero93
+* [#289](https://github.com/NestorTejero/ES2016B/issues/289) Make UB and Units show damage - @sashadgt
+* [#291](https://github.com/NestorTejero/ES2016B/issues/291) Create script for animations - @sashadgt
 
 # TEAM C
 Scrum master: Gifre Rosales Joaquim + Torres Salido Jordi
