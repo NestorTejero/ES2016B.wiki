@@ -44,10 +44,11 @@ Scrum master: Danylenko Oleksandr + Samsó Muñoz Karen
 * [#292](https://github.com/NestorTejero/ES2016B/issues/292) Make stats for Units, Towers, UB - @niko227
 * [#293](https://github.com/NestorTejero/ES2016B/issues/293) Balance AI and shop creating units - @niko227
 
-
-* [#287](https://github.com/NestorTejero/ES2016B/issues/287) Create ranking system - @Solero93
+### Enhancements:
 * [#289](https://github.com/NestorTejero/ES2016B/issues/289) Make UB and Units show damage - @sashadgt
 * [#291](https://github.com/NestorTejero/ES2016B/issues/291) Create script for animations - @sashadgt
+* [#287](https://github.com/NestorTejero/ES2016B/issues/287) Create ranking system - @Solero93
+
 
 # TEAM C
 Scrum master: Gifre Rosales Joaquim + Torres Salido Jordi
