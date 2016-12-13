@@ -30,7 +30,6 @@ Scrum master: Danylenko Oleksandr + Samsó Muñoz Karen
 - Refactor code to be able to upgrade from HUD - @Solero93
 
 ### Story #1 As a player I want to place towers in order to beat the enemy units.
-* [#290](https://github.com/NestorTejero/ES2016B/issues/290) Make towers have different ranges at each level - @sashadgt
 * [#288](https://github.com/NestorTejero/ES2016B/issues/288) Make tower attack at mouse position - @Solero93
 
 ### Story #3 As a player I want a tower to defense.
@@ -41,6 +40,7 @@ Scrum master: Danylenko Oleksandr + Samsó Muñoz Karen
 * [#285](https://github.com/NestorTejero/ES2016B/issues/285) Advanced Map design - @iubeda
 
 ### Story #7 As a player I want several levels of difficulty
+* [#290](https://github.com/NestorTejero/ES2016B/issues/290) Make towers have different ranges at each level - @sashadgt
 * [#292](https://github.com/NestorTejero/ES2016B/issues/292) Make stats for Units, Towers, UB - @niko227
 * [#293](https://github.com/NestorTejero/ES2016B/issues/293) Balance AI and shop creating units - @niko227
 
