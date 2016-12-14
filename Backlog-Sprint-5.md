@@ -2,7 +2,7 @@
 Scrum master: Ortega Garcia Pau
 
 # TEAM B
-Scrum master: Benito Martinez Joan
+Scrum master: Pascual Miralles Nicolás
 
 # TEAM C
 Scrum master: Perarnau Meyer Josep
