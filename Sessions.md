@@ -20,3 +20,4 @@ Sprint 4:
 
 Sprint 5:
 - [20161214 - Dec 14](20161214)
+- [20161221 - Dec 21](20161221) - everbydo together at Theory Class
