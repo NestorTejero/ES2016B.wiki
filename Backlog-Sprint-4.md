@@ -62,6 +62,9 @@ Scrum master: Gifre Rosales Joaquim + Torres Salido Jordi
 ### Story #12 As a designer, I want the game to be developed in a 3D Isometric view:
 - [#265](https://github.com/NestorTejero/ES2016B/issues/265) As a user I want to Zoom in/out and change the way the camera moves. - @quimix93 3h
 
+### Story #11 As a player I want a sounds in game.
+- [#301](https://github.com/NestorTejero/ES2016B/issues/301) As a user I want that volume controls works correctly. - @jmeyerr 1h
+
 ### Internal
 - [#273](https://github.com/NestorTejero/ES2016B/issues/273) As a user I want different sounds that can be useful as gameplay feedback. - @vcampoma7 8h
 - [#272](https://github.com/NestorTejero/ES2016B/issues/272) As a user I want visual indicators of which unity is selected. - @ifernapa10 4h
