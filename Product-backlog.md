@@ -102,3 +102,5 @@
     * Acceptance criteria: Textures must look like they used to but with added damage effects
 * [#307](https://github.com/NestorTejero/ES2016B/issues/307) Create bullet 
     * Acceptance criteria: Small model representing a projectile
+
+###TEAM C
