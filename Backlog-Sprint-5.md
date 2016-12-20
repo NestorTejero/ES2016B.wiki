@@ -16,18 +16,18 @@ Scrum master: Pascual Miralles Nicolás
 # TEAM C
 Scrum master: Perarnau Meyer Josep
 
-### Story #4.1 As a player I want a HUD and a general interface with a good readability:
+### Story #4.1 As a player I want a HUD and a general interface with a good readability.
 - [376](https://github.com/NestorTejero/ES2016B/issues/376) Improve (main)menu Readability - @majosa 2h
 - [370](https://github.com/NestorTejero/ES2016B/issues/370) Feedback text update - @jmeyerr 1h
 - [369](https://github.com/NestorTejero/ES2016B/issues/369) Improve HUD -
 
-### Story #4.2 As a player I want HUD to show useful tooltips:
+### Story #4.2 As a player I want HUD to show useful tooltips.
 - [385](https://github.com/NestorTejero/ES2016B/issues/385) Wave timer - @ifernapa10 2h
 - [373](https://github.com/NestorTejero/ES2016B/issues/373) Power tooltip - @jmeyerr 1.5h
 - [367](https://github.com/NestorTejero/ES2016B/issues/367) Money tooltip - @quimix93
 - [366](https://github.com/NestorTejero/ES2016B/issues/366) Wave transition tooltip - @ifernapa10 2h
 
-### Story #4.2 As a player I want a minimap to get more control:
+### Story #4.2 As a player I want a minimap to get more control.
 - [368](https://github.com/NestorTejero/ES2016B/issues/368) Minimap update - @jmeyerr 2.5h
 
 ### Story #11.1 As a player I want sounds to work properly.
