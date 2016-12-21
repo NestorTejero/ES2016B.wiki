@@ -103,6 +103,22 @@
 * [#307](https://github.com/NestorTejero/ES2016B/issues/307) Create bullet 
     * Acceptance criteria: Small model representing a projectile
 
+##TEAM B
+
+### Story #1 As a player I want to place towers in order to beat the enemy units. TEAMS A,B,C
+
+### Story #3 As a player I want a tower to defense. TEAMS A, B
+* #31 Create Class Diagram
+* #32 Create Base Classes
+
+### Story #5 As a Game Designer I want to have different resources to create new towers. TEAM A, B, C
+
+### Story #7 As a player I want several levels of difficulty
+
+### Story #8 As a Game Designer I want several units/towers of different skills
+
+### Story #11 As a Game Designer I want to have several paths to go through the player tower. TEAM B
+
 ###TEAM C
 
 ### Story #1 As a player I want to place towers in order to beat the enemy units:
