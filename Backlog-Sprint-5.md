@@ -2,13 +2,15 @@
 Scrum master: Ortega Garcia Pau
 
 ### Internal
-- [378](https://github.com/NestorTejero/ES2016B/issues/378) Remove Black Screen from winning video - 4h @vfernaco
+- [378](https://github.com/NestorTejero/ES2016B/issues/378) Remove Black Screen from winning video - 2h @vfernaco
 - [379](https://github.com/NestorTejero/ES2016B/issues/379) Record gameplay - 4h @jdomenmi7
 - [380](https://github.com/NestorTejero/ES2016B/issues/380) Edit gameplay video - 4h @jesusleon1995
 - [381](https://github.com/NestorTejero/ES2016B/issues/381) Web Design - 2h @stefanlonn
 - [382](https://github.com/NestorTejero/ES2016B/issues/382) Web Content - 3h @pauortega 
 - [383](https://github.com/NestorTejero/ES2016B/issues/383) Merge Design and content - 2h @stefanlonn
 - [384](https://github.com/NestorTejero/ES2016B/issues/384) Clean Backlog team A - 1h pauortega
+- [322](https://github.com/NestorTejero/ES2016B/issues/322) Update UPC textures - 2h @vfernaco
+
 
 # TEAM B
 Scrum master: Pascual Miralles Nicolás
