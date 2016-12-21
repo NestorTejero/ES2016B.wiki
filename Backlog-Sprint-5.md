@@ -14,7 +14,7 @@ Scrum master: Ortega Garcia Pau
 Scrum master: Pascual Miralles Nicolás
 ### Story #1 As a player I want to place towers in order to beat the enemy units. TEAMS A,B,C
 
-# #3 As a player I want a tower to defense. TEAMS A, B
+###3 As a player I want a tower to defense. TEAMS A, B
 
 # #5 As a Game Designer I want to have different resources to create new towers. TEAM A, B, C
 
