@@ -111,13 +111,27 @@
 * [#31](https://github.com/NestorTejero/ES2016B/issues/31) Create Class Diagram
 * [#32](https://github.com/NestorTejero/ES2016B/issues/32) Create Base Classes
 * [#38](https://github.com/NestorTejero/ES2016B/issues/38) Implement Win-Lose conditions
+* [#180](https://github.com/NestorTejero/ES2016B/issues/180) Add values to HUD
+* [#201](https://github.com/NestorTejero/ES2016B/issues/201) HUD Information Getters
+* [#287](https://github.com/NestorTejero/ES2016B/issues/287) Create ranking system
+* [#312](https://github.com/NestorTejero/ES2016B/issues/312) Feature ranking system Part1 
+* [#343](https://github.com/NestorTejero/ES2016B/issues/343) Fix hud logic
+* [#399](https://github.com/NestorTejero/ES2016B/issues/399) show add tower Button on HUD
 
 ### Story #5 As a Game Designer I want to have different resources to create new towers. TEAM A, B, C
 * [#42](https://github.com/NestorTejero/ES2016B/issues/42) Upgrade Towers / building Logic
+* [#290](https://github.com/NestorTejero/ES2016B/issues/290) Make towers have different ranges at each level
+* [#344](https://github.com/NestorTejero/ES2016B/issues/344) Towers remake
+* [#346](https://github.com/NestorTejero/ES2016B/issues/346) Laser
+* [#355](https://github.com/NestorTejero/ES2016B/issues/355) Fix Laser
 
 ### Story #7 As a player I want several levels of difficulty
 * [#39](https://github.com/NestorTejero/ES2016B/issues/39) Unit Spawn AI
 * [#115](https://github.com/NestorTejero/ES2016B/issues/115) IA
+* [#116](https://github.com/NestorTejero/ES2016B/issues/116) ReceiveDamage/ Attack logic
+* [#233](https://github.com/NestorTejero/ES2016B/issues/233) Define medium and hard AI
+* [#255](https://github.com/NestorTejero/ES2016B/issues/255) Unify main menu with AI
+* [#358](https://github.com/NestorTejero/ES2016B/issues/358) Balance Hard AI
 
 ### Story #8 As a Game Designer I want several units/towers of different skills
 * [#34](https://github.com/NestorTejero/ES2016B/issues/34) Click Logic
@@ -127,13 +141,37 @@
 * [#48](https://github.com/NestorTejero/ES2016B/issues/48) Navigation System for units
 * [#49](https://github.com/NestorTejero/ES2016B/issues/49) Upgrade / repair Logic
 * [#114](https://github.com/NestorTejero/ES2016B/issues/114) Wave Logic
+* [#133](https://github.com/NestorTejero/ES2016B/issues/133) Spawn logic
+* [#174](https://github.com/NestorTejero/ES2016B/issues/174) Produce units
+* [#189](https://github.com/NestorTejero/ES2016B/issues/189) Projectile Prefab
+* [#237](https://github.com/NestorTejero/ES2016B/issues/237) Create Prefabs of units
+* [#253](https://github.com/NestorTejero/ES2016B/issues/253) Projectile physics
+* [#259](https://github.com/NestorTejero/ES2016B/issues/259) Unit prefabs s3
+* [#284](https://github.com/NestorTejero/ES2016B/issues/284) Improve projectile physics
+* [#288](https://github.com/NestorTejero/ES2016B/issues/288) Make tower attack at mouse position
+* [#289](https://github.com/NestorTejero/ES2016B/issues/289) Make UB and Units show damage 
+* [#291](https://github.com/NestorTejero/ES2016B/issues/291) Create script for animations of units
+* [#308](https://github.com/NestorTejero/ES2016B/issues/308) Unit animation and scripts 
+* [#323](https://github.com/NestorTejero/ES2016B/issues/323) Improve projectile physics
+* [#329](https://github.com/NestorTejero/ES2016B/issues/329) Ability
+* [#335](https://github.com/NestorTejero/ES2016B/issues/335) UB prefabs
+* [#357](https://github.com/NestorTejero/ES2016B/issues/357) Highlight ability in map
 
 
 ### Story #11 As a Game Designer I want to have several paths to go through the player tower. TEAM B
 * [#41](https://github.com/NestorTejero/ES2016B/issues/41) Create more paths to arrive to enemy tower
+* [#286](https://github.com/NestorTejero/ES2016B/issues/286) Create power to see when will new units appear
 
 ### Story #12. As a designer, I want the game to be developed in a 3D Isometric.
 * [#33](https://github.com/NestorTejero/ES2016B/issues/33) Create Terrain
+* [#118](https://github.com/NestorTejero/ES2016B/issues/118) Create map v2
+* [#198](https://github.com/NestorTejero/ES2016B/issues/198) Redesign current map
+* [#231](https://github.com/NestorTejero/ES2016B/issues/231) Simple buildings for the map redesign
+* [#285](https://github.com/NestorTejero/ES2016B/issues/285) Advanced Map design
+* [#304](https://github.com/NestorTejero/ES2016B/issues/304) Improve and create some buildings
+* [#326](https://github.com/NestorTejero/ES2016B/issues/326) Advanced Map design
+* [#349](https://github.com/NestorTejero/ES2016B/issues/349) New elements map
+* [#360](https://github.com/NestorTejero/ES2016B/issues/360) Resize buildings
 
 ###TEAM C
 
