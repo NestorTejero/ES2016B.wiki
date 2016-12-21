@@ -144,7 +144,8 @@
 * [#265](https://github.com/NestorTejero/ES2016B/issues/265) As a user I want to Zoom in/out and change the way the camera moves. - @quimix93
 
 Internal:
-*Story #0.1 As a player I want to be able to select different difficulties and options.**
+
+**Story #0.1 As a player I want to be able to select different difficulties and options.**
 * [#5](https://github.com/NestorTejero/ES2016B/issues/5) Initial Menu - @ire925
 * [#6](https://github.com/NestorTejero/ES2016B/issues/6) Creation Scene Difficulty - @ire925
 
