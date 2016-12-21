@@ -144,7 +144,7 @@
 * [#265](https://github.com/NestorTejero/ES2016B/issues/265) As a user I want to Zoom in/out and change the way the camera moves. - @quimix93
 
 Internal:
-**Story #0.1 As a player I want to be able to select different difficulties and options.**
+*Story #0.1 As a player I want to be able to select different difficulties and options.**
 * [#5](https://github.com/NestorTejero/ES2016B/issues/5) Initial Menu - @ire925
 * [#6](https://github.com/NestorTejero/ES2016B/issues/6) Creation Scene Difficulty - @ire925
 
@@ -201,5 +201,5 @@ General:
 * [#267](https://github.com/NestorTejero/ES2016B/issues/267) As a user I want to recieve feedback while playing.
 * [#266](https://github.com/NestorTejero/ES2016B/issues/266) As a user I want to see an endgame screen to know if I won or lost. - @ire925
 - [374](https://github.com/NestorTejero/ES2016B/issues/374) Show Information in Final Screen - @ire925
-- [371](https://github.com/NestorTejero/ES2016B/issues/371) Icons description - @majosa 4h
+- [371](https://github.com/NestorTejero/ES2016B/issues/371) Icons description - @majosa
 
