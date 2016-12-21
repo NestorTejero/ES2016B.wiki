@@ -104,6 +104,18 @@
     * Acceptance criteria: Small model representing a projectile
 
 ###TEAM C
+
+### Story #1 As a player I want to place towers in order to beat the enemy units:
+* [#268](https://github.com/NestorTejero/ES2016B/issues/268) As a user I want an improved version of adding towers. - @quimix93
+
+**Story #4 As a player I want a HUD display to see my team status.**
+* #185 Design HUD @majosa
+* #181 Update Data in HUD when selecting objects @ifernapa10
+* #182 Functionality LifeBar @ifernapa10
+* [#274](https://github.com/NestorTejero/ES2016B/issues/274) As a designer I want a more intuitive HUD. - @majosa
+* [#271](https://github.com/NestorTejero/ES2016B/issues/271) As a user I want the HUD to give accurate information of the game and useful buttons. - @ifernapa10
+* [#270](https://github.com/NestorTejero/ES2016B/issues/270) As a user I want the Options Scene to improve. - @ire925
+
 **Story #4.1 As a designer I want to have a nice looking HUD.**
 * [#9](https://github.com/NestorTejero/ES2016B/issues/9) Connect HUD to the Game - @ifernapa10
 * [#8](https://github.com/NestorTejero/ES2016B/issues/8) HUD Structure - @majosa
@@ -116,6 +128,9 @@
 **Story #4.3 As a player I want a new design for main menu.**
 * [#99](https://github.com/NestorTejero/ES2016B/issues/99) Design main menu @majosa 4h
 
+### Story #12 As a designer, I want the game to be developed in a 3D Isometric view:
+* [#265](https://github.com/NestorTejero/ES2016B/issues/265) As a user I want to Zoom in/out and change the way the camera moves. - @quimix93
+
 Internal:
 **Story #0.1 As a player I want to be able to select different difficulties and options.**
 * [#5](https://github.com/NestorTejero/ES2016B/issues/5) Initial Menu - @ire925
@@ -127,6 +142,7 @@ Internal:
 **Story #0.3 As a player I want to hear the sound effects and music.**
 * [#13](https://github.com/NestorTejero/ES2016B/issues/13) Intro and Main Music - @vcampoma7
 * [#12](https://github.com/NestorTejero/ES2016B/issues/12) Sound FX - @vcampoma7
+* #183 Sound Integration @vcampoma7
 
 **Story #0.4 As a player I want a desactivate and activate the sound of game.**
 * [#101](https://github.com/NestorTejero/ES2016B/issues/101) Create game settings menu and connect with game @JMeyerr
@@ -143,14 +159,32 @@ Internal:
 
 **Story #0.8 As a player I want a loading screen with short history.**
 * [#102](https://github.com/NestorTejero/ES2016B/issues/102) Create loading screen, and show small history @ire925
+* #187 Create skip button in LoadingScreen @ire925
 
 **Story #0.9 As a player I want a sounds in game.**
 * [#98](https://github.com/NestorTejero/ES2016B/issues/98) Create sounds (bullet, buttons, music) @vcampoma7
 
+**Story #0.10 As a player I want a desactivate and activate the sound of game.**
+* #188 Create Options of MainMenu @ire925
+* [#190](https://github.com/NestorTejero/ES2016B/issues/190) Add icons of sound to PauseMenu @JMeyerr
+* [#221](https://github.com/NestorTejero/ES2016B/issues/221) Audio icons can enable/disable audio @JMeyerr
+
+**Story #0.11 As a player I want a new design for main menu.**
+* #184 Add the same design to all MenuScenes @majosa 
+
+**Story #0.12 As a player I want a add more towers to the map.**
+* #186 Redo Grid @quimix93
+
+**Story #0.13 As a user I want that volume controls works correctly.
+[#301](https://github.com/NestorTejero/ES2016B/issues/301) @jmeyerr
+
 General:
 * [#11](https://github.com/NestorTejero/ES2016B/issues/11) Map Illumination - @quimix93
 * [#7](https://github.com/NestorTejero/ES2016B/issues/7) Main Menu InGame - @JMeyerr
-
-
-
+* [#234](https://github.com/NestorTejero/ES2016B/issues/234) Options Persistence @JMeyerr
+* [#273](https://github.com/NestorTejero/ES2016B/issues/273) As a user I want different sounds that can be useful as gameplay feedback. - @vcampoma7 8h
+* [#272](https://github.com/NestorTejero/ES2016B/issues/272) As a user I want visual indicators of which unity is selected. - @ifernapa10 4h
+* [#269](https://github.com/NestorTejero/ES2016B/issues/269) As a user I want a Minimap that gives info of the game. * @jmeyerr 7h
+* [#267](https://github.com/NestorTejero/ES2016B/issues/267) As a user I want to recieve feedback while playing.
+* [#266](https://github.com/NestorTejero/ES2016B/issues/266) As a user I want to see an endgame screen to know if I won or lost. - @ire925 5,5h
 
