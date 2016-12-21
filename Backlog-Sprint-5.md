@@ -24,15 +24,15 @@ Scrum master: Perarnau Meyer Josep
 ### Story #4.2 As a player I want HUD to show useful tooltips.
 - [385](https://github.com/NestorTejero/ES2016B/issues/385) Wave timer - @ifernapa10 2h
 - [373](https://github.com/NestorTejero/ES2016B/issues/373) Power tooltip - @jmeyerr 1.5h
-- [367](https://github.com/NestorTejero/ES2016B/issues/367) Money tooltip - @quimix93
+- [367](https://github.com/NestorTejero/ES2016B/issues/367) Money tooltip - @quimix93 4h
 - [366](https://github.com/NestorTejero/ES2016B/issues/366) Wave transition tooltip - @ifernapa10 2h
 
 ### Story #4.2 As a player I want a minimap to get more control.
 - [368](https://github.com/NestorTejero/ES2016B/issues/368) Minimap update - @jmeyerr 2.5h
 
 ### Story #11.1 As a player I want sounds to work properly.
-- [372](https://github.com/NestorTejero/ES2016B/issues/372) General sound fixes and settings -
+- [372](https://github.com/NestorTejero/ES2016B/issues/372) General sound fixes and settings - vcampoma7 4h
 
 ### General/Internal
-- [374](https://github.com/NestorTejero/ES2016B/issues/374) Show Information in Final Screen - @ire925
+- [374](https://github.com/NestorTejero/ES2016B/issues/374) Show Information in Final Screen - @ire925 4h
 - [371](https://github.com/NestorTejero/ES2016B/issues/371) Icons description - @majosa 4h
