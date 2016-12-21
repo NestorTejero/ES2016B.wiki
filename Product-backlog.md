@@ -109,15 +109,31 @@
 
 ### Story #3 As a player I want a tower to defense. TEAMS A, B
 * [#31](https://github.com/NestorTejero/ES2016B/issues/31) Create Class Diagram
-* #32 Create Base Classes
+* [#32](https://github.com/NestorTejero/ES2016B/issues/32) Create Base Classes
+* [#38](https://github.com/NestorTejero/ES2016B/issues/38) Implement Win-Lose conditions
 
 ### Story #5 As a Game Designer I want to have different resources to create new towers. TEAM A, B, C
+* [#42](https://github.com/NestorTejero/ES2016B/issues/42) Upgrade Towers / building Logic
 
 ### Story #7 As a player I want several levels of difficulty
+* [#39](https://github.com/NestorTejero/ES2016B/issues/39) Unit Spawn AI
+* [#115](https://github.com/NestorTejero/ES2016B/issues/115) IA
 
 ### Story #8 As a Game Designer I want several units/towers of different skills
+* [#34](https://github.com/NestorTejero/ES2016B/issues/34) Click Logic
+* [#35](https://github.com/NestorTejero/ES2016B/issues/35) Movement Logic
+* [#36](https://github.com/NestorTejero/ES2016B/issues/36) Weapon Logic
+* [#47](https://github.com/NestorTejero/ES2016B/issues47) Projectile Physics
+* [#48](https://github.com/NestorTejero/ES2016B/issues/48) Navigation System for units
+* [#49](https://github.com/NestorTejero/ES2016B/issues/49) Upgrade / repair Logic
+* [#114](https://github.com/NestorTejero/ES2016B/issues/114) Wave Logic
+
 
 ### Story #11 As a Game Designer I want to have several paths to go through the player tower. TEAM B
+* [#41](https://github.com/NestorTejero/ES2016B/issues/41) Create more paths to arrive to enemy tower
+
+### Story #12. As a designer, I want the game to be developed in a 3D Isometric.
+* [#33](https://github.com/NestorTejero/ES2016B/issues/33) Create Terrain
 
 ###TEAM C
 
