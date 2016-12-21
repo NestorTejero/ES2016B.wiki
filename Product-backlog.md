@@ -105,8 +105,6 @@
 
 ##TEAM B
 
-### Story #1 As a player I want to place towers in order to beat the enemy units. TEAMS A,B,C
-
 ### Story #3 As a player I want a tower to defense. TEAMS A, B
 * [#31](https://github.com/NestorTejero/ES2016B/issues/31) Create Class Diagram
 * [#32](https://github.com/NestorTejero/ES2016B/issues/32) Create Base Classes
