@@ -12,17 +12,24 @@ Scrum master: Ortega Garcia Pau
 
 # TEAM B
 Scrum master: Pascual Miralles Nicolás
-### Story #1 As a player I want to place towers in order to beat the enemy units. TEAMS A,B,C
 
 ### Story #3 As a player I want a tower to defense. TEAMS A, B
+- [399](https://github.com/NestorTejero/ES2016B/issues/399) Show Add Tower Button on HUD
 
 ### Story #5 As a Game Designer I want to have different resources to create new towers. TEAM A, B, C
+- [355](https://github.com/NestorTejero/ES2016B/issues/355) Fix laser
 
 ### Story #7 As a player I want several levels of difficulty
+- [357](https://github.com/NestorTejero/ES2016B/issues/357)  Highlight ability in map #357
+- [358](https://github.com/NestorTejero/ES2016B/issues/358) Balance Hard AI #358
+- [293](https://github.com/NestorTejero/ES2016B/issues/293) Balance AI and shop creating units #293
 
 ### Story #8 As a Game Designer I want several units/towers of different skills
+- [292](https://github.com/NestorTejero/ES2016B/issues/292) Make stats for Units, Towers, UB #292
 
 ### Story #11 As a Game Designer I want to have several paths to go through the player tower. TEAM B
+- [360](https://github.com/NestorTejero/ES2016B/issues/360) Resize buildings
+
 
 # TEAM C
 Scrum master: Perarnau Meyer Josep
