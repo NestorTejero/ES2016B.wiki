@@ -171,7 +171,7 @@
 * [#349](https://github.com/NestorTejero/ES2016B/issues/349) New elements map
 * [#360](https://github.com/NestorTejero/ES2016B/issues/360) Resize buildings
 
-###TEAM C
+##TEAM C
 
 ### Story #1 As a player I want to place towers in order to beat the enemy units:
 * [#268](https://github.com/NestorTejero/ES2016B/issues/268) As a user I want an improved version of adding towers. - @quimix93
